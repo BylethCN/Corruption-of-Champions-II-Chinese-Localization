@@ -108,7 +108,7 @@ translate_each_file会调用ollama_translate_v2文件。通过修改ollama_trans
 刻风雫
 SeaP1
 feiyeyyy
-BylethCN（0.9.20 持续更新与全量精校维护）
+Antigravity / DeepSeek（0.9.20 增量翻译、工具链与全量精校）
 
 ### 免责声明
 
