@@ -24,11 +24,11 @@
 
 #### 使用指北
 ##### 电脑
-将exe与translator放入游戏根目录下，双击exe即可启动汉化
+将压缩包内的所有文件（`translator` 文件夹及启动器）放入英文原版游戏根目录（与 `CoC II.exe` 同级）：
+- **推荐使用**：双击 `启动汉化版.bat`（纯文本开源脚本，无杀毒/SmartScreen 误报，首次启动会显示同步进度）；若遇黑屏/闪退/显卡驱动兼容问题，改用 `启动汉化版_NoSandbox.bat`。
+- 也可继续双击 `COC2 CN.exe`（或 `COC2 CN NoSandbox.exe`）无黑框静默启动（已同步升级底层脚本，支持游戏版本检测与秒开缓存）。
 
-<big>是translator文件夹**里面的文件**，translator-/<版本号>放进去是打不开汉化的</big>
-
-若发现无法启动，请使用noSandBox.exe启动
+<big>注意：是把解压出来的 `translator` 文件夹直接放到游戏根目录，不要多套一层 `translator-0.9.20` 外壳目录</big>
 ##### 安卓
 下载APK，安装
 
