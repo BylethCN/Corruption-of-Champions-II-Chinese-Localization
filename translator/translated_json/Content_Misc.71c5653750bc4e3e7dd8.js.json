@@ -7,7 +7,7 @@
   "rowOrder": "new_source_order",
   "total": 12296,
   "shouldTranslate": 6686,
-  "translated": 6729,
+  "translated": 6728,
   "byCategory": {
     "unknown": 2656,
     "speaker": 168,
@@ -108445,7 +108445,7 @@
       "category": "internal_key",
       "shouldTranslate": false,
       "original": "Garret",
-      "translation": "加雷特",
+      "translation": "",
       "start": 3313711,
       "end": 3313719,
       "line": 1,
@@ -108456,7 +108456,7 @@
       "recordId": "Content_Misc:e9be0c31d36442d992c2",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "Content_Misc.71c5653750bc4e3e7dd8.js:3313748:3315877:3cc41c192234",

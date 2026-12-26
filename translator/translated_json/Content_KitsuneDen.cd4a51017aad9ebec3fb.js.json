@@ -7,7 +7,7 @@
   "rowOrder": "new_source_order",
   "total": 5485,
   "shouldTranslate": 2850,
-  "translated": 2992,
+  "translated": 2991,
   "byCategory": {
     "internal_key": 131,
     "speaker": 117,
@@ -107784,7 +107784,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "Kiyoko's Home",
-      "translation": "清子的家",
+      "translation": "",
       "start": 9692555,
       "end": 9692570,
       "line": 1,
@@ -107795,7 +107795,7 @@
       "recordId": "Content_KitsuneDen:042e21016d94298d8fbc",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "Content_KitsuneDen.cd4a51017aad9ebec3fb.js:9692671:9699469:e98ae278928a",

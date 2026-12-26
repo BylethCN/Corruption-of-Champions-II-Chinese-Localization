@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-26T07:25:17.077Z",
+  "generatedAt": "2026-12-26T08:09:53.382Z",
   "version": "0.9.20",
-  "totalApplied": 82022,
+  "totalApplied": 82172,
   "totalSkipped": 0,
   "copiedOriginalJs": 7,
   "generatedTranslatedJs": 31,
@@ -23,7 +23,7 @@
     {
       "jsonName": "505.803ebb8943f5d4e7d3b6.js.json",
       "outputPath": "translator/translated_app/505.803ebb8943f5d4e7d3b6.js",
-      "applied": 3889,
+      "applied": 4135,
       "skipped": 0,
       "rebase": {
         "total": 7906,
@@ -36,7 +36,7 @@
     {
       "jsonName": "673.8ea7b0afa882e440f374.js.json",
       "outputPath": "translator/translated_app/673.8ea7b0afa882e440f374.js",
-      "applied": 13410,
+      "applied": 13316,
       "skipped": 0,
       "rebase": {
         "total": 41101,
@@ -244,7 +244,7 @@
     {
       "jsonName": "Content_KitsuneDen.cd4a51017aad9ebec3fb.js.json",
       "outputPath": "translator/translated_app/Content_KitsuneDen.cd4a51017aad9ebec3fb.js",
-      "applied": 2992,
+      "applied": 2991,
       "skipped": 0,
       "rebase": {
         "total": 5485,
@@ -283,7 +283,7 @@
     {
       "jsonName": "Content_Misc.71c5653750bc4e3e7dd8.js.json",
       "outputPath": "translator/translated_app/Content_Misc.71c5653750bc4e3e7dd8.js",
-      "applied": 6729,
+      "applied": 6728,
       "skipped": 0,
       "rebase": {
         "total": 12296,

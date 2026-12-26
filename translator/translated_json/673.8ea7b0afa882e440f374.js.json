@@ -7,7 +7,7 @@
   "rowOrder": "new_source_order",
   "total": 41101,
   "shouldTranslate": 14624,
-  "translated": 13410,
+  "translated": 13316,
   "byCategory": {
     "unknown": 19364,
     "possible_text": 6514,
@@ -53084,7 +53084,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "druidic fertility",
-      "translation": "德鲁伊的生育力",
+      "translation": "",
       "start": 214564,
       "end": 214583,
       "line": 1,
@@ -53095,7 +53095,7 @@
       "recordId": "673:0c0e306703645ef0c216",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:214607:214783:7287b91aa4a6",
@@ -54544,7 +54544,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "red and white",
-      "translation": "红白相间",
+      "translation": "",
       "start": 220865,
       "end": 220880,
       "line": 1,
@@ -54555,7 +54555,7 @@
       "recordId": "673:edc3b6713003a550e148",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:220905:220927:51e28305e9f7",
@@ -527844,7 +527844,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "Hawkethorne",
-      "translation": "鹰棘镇",
+      "translation": "",
       "start": 3733805,
       "end": 3733818,
       "line": 1,
@@ -527855,7 +527855,7 @@
       "recordId": "673:54c07ca090de8fcfa2ca",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:3733819:3733826:0191dfce8b9e",
@@ -530324,7 +530324,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "Foothills",
-      "translation": "山麓",
+      "translation": "",
       "start": 3765023,
       "end": 3765034,
       "line": 1,
@@ -530335,7 +530335,7 @@
       "recordId": "673:dc0bc4631048b985860f",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:3765035:3765042:09dfab194b1a",
@@ -533164,7 +533164,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Old Forest",
-      "translation": "旧森林",
+      "translation": "",
       "start": 3797309,
       "end": 3797321,
       "line": 1,
@@ -533175,7 +533175,7 @@
       "recordId": "673:ade8f3429f2e735f88d9",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:3797322:3797331:292c4bf3c43a",
@@ -537384,7 +537384,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Harvest Valley",
-      "translation": "丰收谷",
+      "translation": "",
       "start": 3839604,
       "end": 3839620,
       "line": 1,
@@ -537395,7 +537395,7 @@
       "recordId": "673:7417bf7992e30a954bec",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:3839621:3839630:fa9b16727919",
@@ -540624,7 +540624,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "Frostwood",
-      "translation": "霜林",
+      "translation": "",
       "start": 3867972,
       "end": 3867983,
       "line": 1,
@@ -540635,7 +540635,7 @@
       "recordId": "673:51e748ab2f38426ec082",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:3867984:3867992:db48298153d2",
@@ -542664,7 +542664,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Glacial Rift",
-      "translation": "冰川裂谷",
+      "translation": "",
       "start": 3893233,
       "end": 3893247,
       "line": 1,
@@ -542675,7 +542675,7 @@
       "recordId": "673:b5f6b23a865044bc7ee1",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:3893248:3893258:f93d5f3c5800",
@@ -542784,7 +542784,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "Camp",
-      "translation": "营地",
+      "translation": "",
       "start": 3893508,
       "end": 3893514,
       "line": 1,
@@ -542795,7 +542795,7 @@
       "recordId": "673:75d3d3aee0120f1a4668",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:3893568:3893570:da39a3ee5e6b",
@@ -542824,7 +542824,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "Sinkhole",
-      "translation": "天坑",
+      "translation": "",
       "start": 3893599,
       "end": 3893609,
       "line": 1,
@@ -542835,7 +542835,7 @@
       "recordId": "673:d76d9f1e789b8cfa440e",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:3893661:3893663:da39a3ee5e6b",
@@ -542864,7 +542864,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "Sluicehouse",
-      "translation": "水闸房",
+      "translation": "",
       "start": 3893692,
       "end": 3893705,
       "line": 1,
@@ -542875,7 +542875,7 @@
       "recordId": "673:08c7d93c7be47caa9e56",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:3893772:3895143:2d310b13c97d",
@@ -542904,7 +542904,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "The Auroran Vigil",
-      "translation": "极光守望者",
+      "translation": "",
       "start": 3895301,
       "end": 3895320,
       "line": 1,
@@ -542915,7 +542915,7 @@
       "recordId": "673:e11d3e76afa646bae7b8",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:3895396:3895398:da39a3ee5e6b",
@@ -543324,7 +543324,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Ruined Shrine",
-      "translation": "荒废神龛",
+      "translation": "",
       "start": 3895957,
       "end": 3895972,
       "line": 1,
@@ -543335,7 +543335,7 @@
       "recordId": "673:01a4f47dd7db8c21e9fe",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:3895973:3895981:f0f0d849e911",
@@ -543864,7 +543864,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Astral Plane",
-      "translation": "星界",
+      "translation": "",
       "start": 3898078,
       "end": 3898092,
       "line": 1,
@@ -543875,7 +543875,7 @@
       "recordId": "673:c53dadd439fe3792cdd9",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:3898093:3898102:1aeb905876fb",
@@ -544604,7 +544604,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Kiyoko's Home",
-      "translation": "清子的家",
+      "translation": "",
       "start": 3921851,
       "end": 3921866,
       "line": 1,
@@ -544615,7 +544615,7 @@
       "recordId": "673:5b21b569f6472324eb2f",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:3921867:3921881:623cec80b682",
@@ -545344,7 +545344,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Kinu's Home",
-      "translation": "绮奴的家",
+      "translation": "",
       "start": 3934046,
       "end": 3934059,
       "line": 1,
@@ -545355,7 +545355,7 @@
       "recordId": "673:273012c0846e5b81b770",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:3934060:3934072:6aac4766acf5",
@@ -547604,7 +547604,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "Wayfort",
-      "translation": "驿堡",
+      "translation": "",
       "start": 3947937,
       "end": 3947946,
       "line": 1,
@@ -547615,7 +547615,7 @@
       "recordId": "673:8f7f726d00f9780f2ea4",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:3947947:3947956:f05ca6a0e859",
@@ -548044,7 +548044,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Matiha's Tower",
-      "translation": "玛蒂哈的高塔",
+      "translation": "",
       "start": 3948659,
       "end": 3948675,
       "line": 1,
@@ -548055,7 +548055,7 @@
       "recordId": "673:12a97d4d9004579ef974",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:3948676:3948685:e257b6da14ba",
@@ -548184,7 +548184,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Kitsune Camp",
-      "translation": "狐妖营地",
+      "translation": "",
       "start": 3948903,
       "end": 3948917,
       "line": 1,
@@ -548195,7 +548195,7 @@
       "recordId": "673:64e2af844de1eeb0a568",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:3948918:3948927:174c6795a490",
@@ -548624,7 +548624,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Logging Camp",
-      "translation": "伐木营地",
+      "translation": "",
       "start": 3949646,
       "end": 3949660,
       "line": 1,
@@ -548635,7 +548635,7 @@
       "recordId": "673:3488cb1de00b518db7c9",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:3949661:3949671:bfe0040ad8f3",
@@ -548864,7 +548864,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Old Watchtower",
-      "translation": "旧瞭望塔",
+      "translation": "",
       "start": 3950546,
       "end": 3950562,
       "line": 1,
@@ -548875,7 +548875,7 @@
       "recordId": "673:4f1989e511d7b825b8d8",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:3950563:3950571:9d72b8ea9a14",
@@ -551704,7 +551704,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Fort Marrok",
-      "translation": "马罗克堡",
+      "translation": "",
       "start": 3968245,
       "end": 3968258,
       "line": 1,
@@ -551715,7 +551715,7 @@
       "recordId": "673:b25f1590ea108d324068",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:3968259:3968268:9dc7cf9875b2",
@@ -552884,7 +552884,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Sorran Altar",
-      "translation": "索拉祭坛",
+      "translation": "",
       "start": 3978451,
       "end": 3978465,
       "line": 1,
@@ -552895,7 +552895,7 @@
       "recordId": "673:735ba14c8bb3b3acd93d",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:3978466:3978475:e89351afa4c3",
@@ -554824,7 +554824,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Kervus Warcamp",
-      "translation": "克尔维斯战营",
+      "translation": "",
       "start": 3984145,
       "end": 3984161,
       "line": 1,
@@ -554835,7 +554835,7 @@
       "recordId": "673:5ff597694027ce50f965",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:3984162:3984172:cc1ee5189a32",
@@ -556224,7 +556224,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Marefolk Village",
-      "translation": "马雷福克村",
+      "translation": "",
       "start": 3997289,
       "end": 3997307,
       "line": 1,
@@ -556235,7 +556235,7 @@
       "recordId": "673:70f31a3dfb0d13aaeef8",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:3997308:3997319:fe18adb0ef74",
@@ -556704,7 +556704,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Oxana's Mansion",
-      "translation": "奥克萨娜的宅邸",
+      "translation": "",
       "start": 3998437,
       "end": 3998454,
       "line": 1,
@@ -556715,7 +556715,7 @@
       "recordId": "673:f3fcc9d555cc4f3bef9a",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:3998455:3998462:946b500f76ea",
@@ -557464,7 +557464,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Hostile Fox Den",
-      "translation": "敌对狐巢",
+      "translation": "",
       "start": 4005491,
       "end": 4005508,
       "line": 1,
@@ -557475,7 +557475,7 @@
       "recordId": "673:6e0f85bfcf2a13592794",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4005509:4005524:9950ed5d5cd2",
@@ -558924,7 +558924,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Kitsune Den",
-      "translation": "狐妖巢穴",
+      "translation": "",
       "start": 4029844,
       "end": 4029857,
       "line": 1,
@@ -558935,7 +558935,7 @@
       "recordId": "673:570e4753a6e99f636e5c",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4029858:4029871:0f41438b00bc",
@@ -559924,7 +559924,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Kitsune Den F1",
-      "translation": "狐妖巢穴 F1",
+      "translation": "",
       "start": 4043118,
       "end": 4043134,
       "line": 1,
@@ -559935,7 +559935,7 @@
       "recordId": "673:67347c2cf15a69e32b9f",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4043135:4043148:6cd720a92777",
@@ -562464,7 +562464,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Ways Between",
-      "translation": "界间之路",
+      "translation": "",
       "start": 4058804,
       "end": 4058818,
       "line": 1,
@@ -562475,7 +562475,7 @@
       "recordId": "673:34e5b6b9a8ba190d9648",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4058819:4058825:3b5b9b4be382",
@@ -564304,7 +564304,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Hornet Hive",
-      "translation": "胡蜂巢穴",
+      "translation": "",
       "start": 4064420,
       "end": 4064433,
       "line": 1,
@@ -564315,7 +564315,7 @@
       "recordId": "673:7d64d900b1c62133d41a",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4064434:4064441:1d8d82641f18",
@@ -565424,7 +565424,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Winter City",
-      "translation": "冬城",
+      "translation": "",
       "start": 4072337,
       "end": 4072350,
       "line": 1,
@@ -565435,7 +565435,7 @@
       "recordId": "673:0180d990ced47374a135",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4072431:4072791:792eb68a1d0a",
@@ -566744,7 +566744,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Palace of Ice F1",
-      "translation": "冰之宫殿 F1",
+      "translation": "",
       "start": 4081641,
       "end": 4081659,
       "line": 1,
@@ -566755,7 +566755,7 @@
       "recordId": "673:088099ed36754efedf07",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4081743:4082099:f7d7840006dd",
@@ -567364,7 +567364,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Palace of Ice B1",
-      "translation": "冰之宫殿 B1",
+      "translation": "",
       "start": 4084981,
       "end": 4084999,
       "line": 1,
@@ -567375,7 +567375,7 @@
       "recordId": "673:c4ff884cd9747a5bf58c",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4085084:4085397:12f51008c22c",
@@ -568244,7 +568244,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Palace of Ice F2",
-      "translation": "冰之宫殿 F2",
+      "translation": "",
       "start": 4090558,
       "end": 4090576,
       "line": 1,
@@ -568255,7 +568255,7 @@
       "recordId": "673:0c76723c0688f37a5e22",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4090661:4091144:ae3440c54cc0",
@@ -568464,7 +568464,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Palace of Ice F3",
-      "translation": "冰之宫殿 F3",
+      "translation": "",
       "start": 4091553,
       "end": 4091571,
       "line": 1,
@@ -568475,7 +568475,7 @@
       "recordId": "673:1fcb27d79e3a5ac11626",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4091762:4092262:9036c42e5f3a",
@@ -570084,7 +570084,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Centaur Village",
-      "translation": "半人马村",
+      "translation": "",
       "start": 4110607,
       "end": 4110624,
       "line": 1,
@@ -570095,7 +570095,7 @@
       "recordId": "673:fb8c5bc2f4443889d26a",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4110625:4110632:6dc4d78292ec",
@@ -570224,7 +570224,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Frozen Tower",
-      "translation": "冰封高塔",
+      "translation": "",
       "start": 4110950,
       "end": 4110964,
       "line": 1,
@@ -570235,7 +570235,7 @@
       "recordId": "673:d7f74fa118cb3532f628",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4110965:4110971:0fa2e15110f0",
@@ -571364,7 +571364,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Palace Catacombs",
-      "translation": "宫殿地下墓穴",
+      "translation": "",
       "start": 4119048,
       "end": 4119066,
       "line": 1,
@@ -571375,7 +571375,7 @@
       "recordId": "673:39d27d15e25a633e51ea",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4119067:4119073:86fd3cf0ef21",
@@ -571644,7 +571644,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Old Hawkethorne",
-      "translation": "旧鹰棘镇",
+      "translation": "",
       "start": 4122805,
       "end": 4122822,
       "line": 1,
@@ -571655,7 +571655,7 @@
       "recordId": "673:51e3d9fece1e00084b10",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4122823:4122831:951388b196c5",
@@ -571884,7 +571884,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Storied Forest",
-      "translation": "传说之森",
+      "translation": "",
       "start": 4125230,
       "end": 4125246,
       "line": 1,
@@ -571895,7 +571895,7 @@
       "recordId": "673:fd988425f310f66eba4d",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4125247:4125257:d48a1ea878d1",
@@ -572224,7 +572224,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Fire Temple",
-      "translation": "火焰神殿",
+      "translation": "",
       "start": 4128222,
       "end": 4128235,
       "line": 1,
@@ -572235,7 +572235,7 @@
       "recordId": "673:8f71624e59cf4ea8b8a8",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4128236:4128243:313e2ddb6b0e",
@@ -572864,7 +572864,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Ship Interior",
-      "translation": "船舱内部",
+      "translation": "",
       "start": 4135245,
       "end": 4135260,
       "line": 1,
@@ -572875,7 +572875,7 @@
       "recordId": "673:c38656c37322ff3314c1",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4135261:4135268:222da8ac67ac",
@@ -575304,7 +575304,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "Wayfort",
-      "translation": "驿堡",
+      "translation": "",
       "start": 4212514,
       "end": 4212523,
       "line": 1,
@@ -575315,7 +575315,7 @@
       "recordId": "673:a450cfcbea0e009acc3f",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4212524:4212534:56e0244ba17d",
@@ -581484,7 +581484,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "Undermountain",
-      "translation": "山底遗迹",
+      "translation": "",
       "start": 4281250,
       "end": 4281265,
       "line": 1,
@@ -581495,7 +581495,7 @@
       "recordId": "673:c3dfa7c702f6e4e55bc2",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4281266:4281274:60dbeca388a7",
@@ -583344,7 +583344,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Abyssal Depths F1",
-      "translation": "深渊之底 F1",
+      "translation": "",
       "start": 4301319,
       "end": 4301338,
       "line": 1,
@@ -583355,7 +583355,7 @@
       "recordId": "673:dd16de0ebee26bba01ac",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4301422:4302053:51eb0e918259",
@@ -584064,7 +584064,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Abyssal Depths F2",
-      "translation": "深渊之底 F2",
+      "translation": "",
       "start": 4308275,
       "end": 4308294,
       "line": 1,
@@ -584075,7 +584075,7 @@
       "recordId": "673:7ebef203b28def849c9d",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4308509:4308511:da39a3ee5e6b",
@@ -586804,7 +586804,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Khor'minos Outskirts",
-      "translation": "科尔米诺斯郊外",
+      "translation": "",
       "start": 4324161,
       "end": 4324183,
       "line": 1,
@@ -586815,7 +586815,7 @@
       "recordId": "673:8ac9d74bc70b6f6f6a2f",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4324184:4324190:7d4a590eb858",
@@ -587824,7 +587824,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Khor'minos Palace",
-      "translation": "科尔米诺斯宫殿",
+      "translation": "",
       "start": 4335042,
       "end": 4335061,
       "line": 1,
@@ -587835,7 +587835,7 @@
       "recordId": "673:db6463d2e322647e5622",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4335062:4335069:2baae317b1ab",
@@ -588564,7 +588564,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Dream Palace",
-      "translation": "梦境宫殿",
+      "translation": "",
       "start": 4341614,
       "end": 4341628,
       "line": 1,
@@ -588575,7 +588575,7 @@
       "recordId": "673:bbbf72cfaab092f549b4",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4341629:4341636:5a587e612bc5",
@@ -588824,7 +588824,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Tiran Temple B1",
-      "translation": "蒂拉神殿 B1",
+      "translation": "",
       "start": 4344338,
       "end": 4344355,
       "line": 1,
@@ -588835,7 +588835,7 @@
       "recordId": "673:0ad0beaff7c63ac7e98f",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4344438:4345115:c6c91ee5c244",
@@ -589344,7 +589344,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Tiran Temple B2",
-      "translation": "蒂拉神殿 B2",
+      "translation": "",
       "start": 4349365,
       "end": 4349382,
       "line": 1,
@@ -589355,7 +589355,7 @@
       "recordId": "673:c8f3e681903f9c5f4a51",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4349595:4350548:238b9b2b99ee",
@@ -590024,7 +590024,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Temple of Elosa",
-      "translation": "埃洛萨神殿",
+      "translation": "",
       "start": 4356663,
       "end": 4356680,
       "line": 1,
@@ -590035,7 +590035,7 @@
       "recordId": "673:9e3a5d9ef35bc9dcc2af",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4356681:4356689:1f0389f5c667",
@@ -595424,7 +595424,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Khor'minos Main Street",
-      "translation": "科尔米诺斯主街",
+      "translation": "",
       "start": 4398735,
       "end": 4398759,
       "line": 1,
@@ -595435,7 +595435,7 @@
       "recordId": "673:d4974ac0729a4db697ee",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4398760:4398767:1e610b354300",
@@ -597164,7 +597164,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Grave of Saints",
-      "translation": "圣者之墓",
+      "translation": "",
       "start": 4407341,
       "end": 4407358,
       "line": 1,
@@ -597175,7 +597175,7 @@
       "recordId": "673:19e9d079821213b86c4f",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4407359:4407367:bcb402036ced",
@@ -597604,7 +597604,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Khor'minos Baths",
-      "translation": "科尔米诺斯浴场",
+      "translation": "",
       "start": 4408277,
       "end": 4408295,
       "line": 1,
@@ -597615,7 +597615,7 @@
       "recordId": "673:29bcb530b6164336350c",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4408296:4408303:529de491df01",
@@ -598064,7 +598064,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Khor'minos Baths",
-      "translation": "科尔米诺斯浴场",
+      "translation": "",
       "start": 4412223,
       "end": 4412241,
       "line": 1,
@@ -598075,7 +598075,7 @@
       "recordId": "673:1b00476f04309cd70440",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4412296:4412977:387e54808aa4",
@@ -599084,7 +599084,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Bath House Secret Lair",
-      "translation": "浴场密室",
+      "translation": "",
       "start": 4421206,
       "end": 4421230,
       "line": 1,
@@ -599095,7 +599095,7 @@
       "recordId": "673:ed5362f17748b9e92430",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4421418:4423612:dafda27798ad",
@@ -601304,7 +601304,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Matiha's Tower",
-      "translation": "玛蒂哈的高塔",
+      "translation": "",
       "start": 4430699,
       "end": 4430715,
       "line": 1,
@@ -601315,7 +601315,7 @@
       "recordId": "673:4fbe8fec50a894d8f0df",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4430716:4430722:8b134e047415",
@@ -602484,7 +602484,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Temple of Challenge",
-      "translation": "试炼神殿",
+      "translation": "",
       "start": 4440626,
       "end": 4440647,
       "line": 1,
@@ -602495,7 +602495,7 @@
       "recordId": "673:db04ce36a90373dacd78",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4440648:4440660:f402cca1d247",
@@ -603524,7 +603524,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "Starhome",
-      "translation": "星之家",
+      "translation": "",
       "start": 4449150,
       "end": 4449160,
       "line": 1,
@@ -603535,7 +603535,7 @@
       "recordId": "673:e031b969ce6cc406e801",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4449161:4449172:5155d3edde0a",
@@ -604464,7 +604464,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Palace of Light",
-      "translation": "光之宫殿",
+      "translation": "",
       "start": 4463720,
       "end": 4463737,
       "line": 1,
@@ -604475,7 +604475,7 @@
       "recordId": "673:7ebe506e8f9350f443f1",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4463738:4463747:b8ab9a83e9c8",
@@ -605364,7 +605364,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Castle Hawkstone",
-      "translation": "鹰棘城堡",
+      "translation": "",
       "start": 4470082,
       "end": 4470100,
       "line": 1,
@@ -605375,7 +605375,7 @@
       "recordId": "673:fa8b92fe8bff7fbc5707",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4470101:4470113:bbdbeab2f290",
@@ -605904,7 +605904,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Old Mine",
-      "translation": "废弃矿井",
+      "translation": "",
       "start": 4475506,
       "end": 4475516,
       "line": 1,
@@ -605915,7 +605915,7 @@
       "recordId": "673:9c9123c264a8fc7254ac",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4475517:4475524:22c8ad752e6e",
@@ -606244,7 +606244,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Dragon Lair",
-      "translation": "巨龙巢穴",
+      "translation": "",
       "start": 4476202,
       "end": 4476215,
       "line": 1,
@@ -606255,7 +606255,7 @@
       "recordId": "673:dab3ebc058fd62fcdc5f",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4476216:4476224:214c2e1ddedd",
@@ -607704,7 +607704,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "Dracia",
-      "translation": "达拉西亚",
+      "translation": "",
       "start": 4488282,
       "end": 4488290,
       "line": 1,
@@ -607715,7 +607715,7 @@
       "recordId": "673:907798c9c0f04324bf65",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4488371:4488962:0e51e33a845c",
@@ -608124,7 +608124,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Dracia Tower F1",
-      "translation": "达拉西亚高塔 F1",
+      "translation": "",
       "start": 4491658,
       "end": 4491675,
       "line": 1,
@@ -608135,7 +608135,7 @@
       "recordId": "673:96ce3767f74b790ca112",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4491730:4492196:e91160e62aeb",
@@ -608444,7 +608444,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Dracia Tower F2",
-      "translation": "达拉西亚高塔 F2",
+      "translation": "",
       "start": 4493945,
       "end": 4493962,
       "line": 1,
@@ -608455,7 +608455,7 @@
       "recordId": "673:bbc67b9b3da22adab95b",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4494017:4495148:5c9046e1842d",
@@ -608764,7 +608764,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Dracia Tower F3",
-      "translation": "达拉西亚高塔 F3",
+      "translation": "",
       "start": 4497426,
       "end": 4497443,
       "line": 1,
@@ -608775,7 +608775,7 @@
       "recordId": "673:5af52efce2a31cb61827",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4497524:4498077:24c00d66f590",
@@ -609584,7 +609584,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Dracia Keep F1",
-      "translation": "达拉西亚要塞 F1",
+      "translation": "",
       "start": 4502512,
       "end": 4502528,
       "line": 1,
@@ -609595,7 +609595,7 @@
       "recordId": "673:869d650ba88b7f40cf07",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4502614:4503218:30f2fedde830",
@@ -610204,7 +610204,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Dracia Keep F2",
-      "translation": "达拉西亚要塞 F2",
+      "translation": "",
       "start": 4505709,
       "end": 4505725,
       "line": 1,
@@ -610215,7 +610215,7 @@
       "recordId": "673:52ce2c8df8bf4f99b8ff",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4505938:4507967:1ab078c93706",
@@ -613024,7 +613024,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Ruins of Xadaron",
-      "translation": "扎达伦遗迹",
+      "translation": "",
       "start": 4551153,
       "end": 4551171,
       "line": 1,
@@ -613035,7 +613035,7 @@
       "recordId": "673:bab100f6e19a68ca7596",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4551172:4551178:3aeceadc4842",
@@ -616304,7 +616304,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Windy Peaks",
-      "translation": "风啸群峰",
+      "translation": "",
       "start": 4583888,
       "end": 4583901,
       "line": 1,
@@ -616315,7 +616315,7 @@
       "recordId": "673:338753766d5cf2740b72",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4583902:4583910:94da5d533d50",
@@ -616744,7 +616744,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Mountain Boneyard",
-      "translation": "山岭骸骨地",
+      "translation": "",
       "start": 4592312,
       "end": 4592331,
       "line": 1,
@@ -616755,7 +616755,7 @@
       "recordId": "673:4de71f15418121b51c80",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4592332:4592340:cdb4182376b5",
@@ -617004,7 +617004,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Shattered Hallways",
-      "translation": "破碎长廊",
+      "translation": "",
       "start": 4593813,
       "end": 4593833,
       "line": 1,
@@ -617015,7 +617015,7 @@
       "recordId": "673:11408762b93fdc92fd09",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4593918:4594588:347efad1a3e8",
@@ -618124,7 +618124,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Warped Wayfort",
-      "translation": "扭曲驿堡",
+      "translation": "",
       "start": 4604303,
       "end": 4604319,
       "line": 1,
@@ -618135,7 +618135,7 @@
       "recordId": "673:0a78e6141fbbe25a9ace",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4604374:4605180:6753bf9323d2",
@@ -618344,7 +618344,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Shattered Hallways",
-      "translation": "破碎长廊",
+      "translation": "",
       "start": 4606451,
       "end": 4606471,
       "line": 1,
@@ -618355,7 +618355,7 @@
       "recordId": "673:b2e16d60297060a93066",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4606660:4607300:9c27138a6147",
@@ -619864,7 +619864,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Southern Waterhead",
-      "translation": "南方水源地",
+      "translation": "",
       "start": 4616432,
       "end": 4616452,
       "line": 1,
@@ -619875,7 +619875,7 @@
       "recordId": "673:84430a195736900f2e46",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4616453:4616461:9fa517b8a44b",
@@ -621124,7 +621124,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Unnamed Village",
-      "translation": "无名村庄",
+      "translation": "",
       "start": 4626874,
       "end": 4626891,
       "line": 1,
@@ -621135,7 +621135,7 @@
       "recordId": "673:c4d5c9f4ad44766c7cc8",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4626892:4626900:cf18e79cae74",
@@ -624664,7 +624664,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Hawkethorne ",
-      "translation": "鹰棘镇 ",
+      "translation": "",
       "start": 4668742,
       "end": 4668756,
       "line": 1,
@@ -624675,7 +624675,7 @@
       "recordId": "673:98c245a0a7bd506f2554",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4668757:4668765:3558c234a7b5",
@@ -625564,7 +625564,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Tribal Shorecamp",
-      "translation": "部落海岸营地",
+      "translation": "",
       "start": 4673452,
       "end": 4673470,
       "line": 1,
@@ -625575,7 +625575,7 @@
       "recordId": "673:ef1eb45068738fb64f93",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4673471:4673483:f0c5f302e831",
@@ -625924,7 +625924,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Mine Exterior",
-      "translation": "矿井外围",
+      "translation": "",
       "start": 4675505,
       "end": 4675520,
       "line": 1,
@@ -625935,7 +625935,7 @@
       "recordId": "673:12fa1e3f49fd6d35ae37",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4675600:4676316:34d538129f86",
@@ -627044,7 +627044,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Corrupted Mine",
-      "translation": "腐化矿井",
+      "translation": "",
       "start": 4683898,
       "end": 4683914,
       "line": 1,
@@ -627055,7 +627055,7 @@
       "recordId": "673:05aed9dfeb9a7112550a",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4684079:4684552:9130ce8bb438",
@@ -628424,7 +628424,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Khor'minos Harbor",
-      "translation": "科尔米诺斯港",
+      "translation": "",
       "start": 4690897,
       "end": 4690916,
       "line": 1,
@@ -628435,7 +628435,7 @@
       "recordId": "673:fb308e6592d8a0013834",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4690917:4690926:4c69634691a2",
@@ -629184,7 +629184,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Imp Breeding Pits",
-      "translation": "小恶魔繁育坑",
+      "translation": "",
       "start": 4692331,
       "end": 4692350,
       "line": 1,
@@ -629195,7 +629195,7 @@
       "recordId": "673:084d81e494a41b25f4ad",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4692431:4692433:da39a3ee5e6b",
@@ -630404,7 +630404,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "The Courtyard",
-      "translation": "庭院",
+      "translation": "",
       "start": 4694488,
       "end": 4694503,
       "line": 1,
@@ -630415,7 +630415,7 @@
       "recordId": "673:8120ab54dc478bbf3e95",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4694585:4694587:da39a3ee5e6b",
@@ -631624,7 +631624,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "The Great Tower Interior",
-      "translation": "大高塔内部",
+      "translation": "",
       "start": 4696615,
       "end": 4696641,
       "line": 1,
@@ -631635,7 +631635,7 @@
       "recordId": "673:88389dd321a8788da0e0",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4696722:4696724:da39a3ee5e6b",
@@ -632444,7 +632444,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Ruined Tower Interior",
-      "translation": "残破高塔内部",
+      "translation": "",
       "start": 4698067,
       "end": 4698090,
       "line": 1,
@@ -632455,7 +632455,7 @@
       "recordId": "673:3c88467424cf3a8cf227",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4698304:4699469:e5e38214fd43",
@@ -637764,7 +637764,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "Coastlands",
-      "translation": "海岸地带",
+      "translation": "",
       "start": 4762223,
       "end": 4762235,
       "line": 1,
@@ -637775,7 +637775,7 @@
       "recordId": "673:91c7939ed4acba8fd7ee",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4762236:4762244:d2e31dcc71a9",
@@ -638704,7 +638704,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Tychris Palace F1",
-      "translation": "提克里斯宫殿 F1",
+      "translation": "",
       "start": 4770486,
       "end": 4770505,
       "line": 1,
@@ -638715,7 +638715,7 @@
       "recordId": "673:6c5cc580f273b2e493b1",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4770591:4770946:61d2cd321588",
@@ -639424,7 +639424,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Tychris Palace F2",
-      "translation": "提克里斯宫殿 F2",
+      "translation": "",
       "start": 4775263,
       "end": 4775282,
       "line": 1,
@@ -639435,7 +639435,7 @@
       "recordId": "673:8b3fc093c7a223f1eb3d",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4775368:4775575:216753e7bd1b",
@@ -639744,7 +639744,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Tychris Palace B1",
-      "translation": "提克里斯宫殿 B1",
+      "translation": "",
       "start": 4778124,
       "end": 4778143,
       "line": 1,
@@ -639755,7 +639755,7 @@
       "recordId": "673:96bacaa53c7f0bdf0e7b",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4778361:4778363:da39a3ee5e6b",
@@ -640064,7 +640064,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "The Baronies",
-      "translation": "诸男爵领",
+      "translation": "",
       "start": 4779861,
       "end": 4779875,
       "line": 1,
@@ -640075,7 +640075,7 @@
       "recordId": "673:bce2605ce4f9a55da5a5",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4779876:4779884:86d22e8cc2b1",
@@ -641304,7 +641304,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "Novitauri Estate",
-      "translation": "诺维陶里庄园",
+      "translation": "",
       "start": 4787812,
       "end": 4787830,
       "line": 1,
@@ -641315,7 +641315,7 @@
       "recordId": "673:bc58a62b3eb7a3903e73",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:4787831:4787839:7cd4aa0fb85c",
