@@ -7,7 +7,7 @@
   "rowOrder": "new_source_order",
   "total": 41101,
   "shouldTranslate": 14624,
-  "translated": 13411,
+  "translated": 13405,
   "byCategory": {
     "unknown": 19364,
     "possible_text": 6514,
@@ -522004,7 +522004,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "Strength",
-      "translation": "力量",
+      "translation": "",
       "start": 3682570,
       "end": 3682580,
       "line": 1,
@@ -522015,7 +522015,7 @@
       "recordId": "673:f5d7def537adfe574616",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:3682581:3682592:95e6dab2c81e",
@@ -522024,7 +522024,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "Toughness",
-      "translation": "体格",
+      "translation": "",
       "start": 3682581,
       "end": 3682592,
       "line": 1,
@@ -522035,7 +522035,7 @@
       "recordId": "673:c60351e3a7c519a99736",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:3682593:3682602:0fc9a6edb3ce",
@@ -522044,7 +522044,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "Agility",
-      "translation": "敏捷",
+      "translation": "",
       "start": 3682593,
       "end": 3682602,
       "line": 1,
@@ -522055,7 +522055,7 @@
       "recordId": "673:807325b6978f0debbe05",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:3682603:3682612:7792e5ed02c6",
@@ -522064,7 +522064,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "Cunning",
-      "translation": "机敏",
+      "translation": "",
       "start": 3682603,
       "end": 3682612,
       "line": 1,
@@ -522075,7 +522075,7 @@
       "recordId": "673:c16e5b165e6e97a59069",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:3682613:3682624:dcd5abfb0da7",
@@ -522084,7 +522084,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "Willpower",
-      "translation": "意志",
+      "translation": "",
       "start": 3682613,
       "end": 3682624,
       "line": 1,
@@ -522095,7 +522095,7 @@
       "recordId": "673:29b235137d8b433b52bf",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:3682625:3682635:89a8a335a746",
@@ -522104,7 +522104,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "Presence",
-      "translation": "魅力",
+      "translation": "",
       "start": 3682625,
       "end": 3682635,
       "line": 1,
@@ -522115,7 +522115,7 @@
       "recordId": "673:5a30cf8210b00993cea5",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "translated_0.9.20"
+      "updateStatus": "untranslated"
     },
     {
       "id": "673.8ea7b0afa882e440f374.js:3682650:3682665:884b56e25cde",

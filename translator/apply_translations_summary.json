@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-12-26T02:18:37.637Z",
   "version": "0.9.20",
-  "totalApplied": 81744,
+  "totalApplied": 81738,
   "totalSkipped": 0,
   "copiedOriginalJs": 7,
   "generatedTranslatedJs": 31,
@@ -36,7 +36,7 @@
     {
       "jsonName": "673.8ea7b0afa882e440f374.js.json",
       "outputPath": "translator/translated_app/673.8ea7b0afa882e440f374.js",
-      "applied": 13411,
+      "applied": 13405,
       "skipped": 0,
       "rebase": {
         "total": 41101,
