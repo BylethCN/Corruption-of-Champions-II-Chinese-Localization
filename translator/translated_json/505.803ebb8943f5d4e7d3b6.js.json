@@ -7,7 +7,7 @@
   "rowOrder": "new_source_order",
   "total": 7906,
   "shouldTranslate": 1843,
-  "translated": 3610,
+  "translated": 3889,
   "byCategory": {
     "unknown": 4474,
     "possible_text": 1443,
@@ -14984,7 +14984,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "short",
-      "translation": "",
+      "translation": "短短的",
       "start": 116870,
       "end": 116877,
       "line": 1,
@@ -14995,7 +14995,7 @@
       "recordId": "505:7214077381d1c695e77f",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:117041:117053:c44fd2822a1d",
@@ -15084,7 +15084,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "neck-length",
-      "translation": "",
+      "translation": "及颈的",
       "start": 117158,
       "end": 117171,
       "line": 1,
@@ -15095,7 +15095,7 @@
       "recordId": "505:6e18735db99d21aee2f1",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:117175:117192:1549deab5f8b",
@@ -15104,7 +15104,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "shoulder-length",
-      "translation": "",
+      "translation": "及肩的",
       "start": 117175,
       "end": 117192,
       "line": 1,
@@ -15115,7 +15115,7 @@
       "recordId": "505:08969af4ce48e00d63a1",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:117231:117237:bd3027fa569e",
@@ -16124,7 +16124,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "ponytail",
-      "translation": "",
+      "translation": "马尾辫",
       "start": 119298,
       "end": 119308,
       "line": 1,
@@ -16135,7 +16135,7 @@
       "recordId": "505:b5dfea6dc562bf2a0164",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:119338:119347:4bf7d04788dd",
@@ -16384,7 +16384,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "afro",
-      "translation": "",
+      "translation": "爆炸头",
       "start": 119670,
       "end": 119676,
       "line": 1,
@@ -16395,7 +16395,7 @@
       "recordId": "505:744adbc328b1ef9f371e",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:119678:119686:4416a540df00",
@@ -16424,7 +16424,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "mohawk",
-      "translation": "",
+      "translation": "莫西干头",
       "start": 119712,
       "end": 119720,
       "line": 1,
@@ -16435,7 +16435,7 @@
       "recordId": "505:69291512ecd4c319bfd9",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:119722:119730:c4fb0314e76a",
@@ -17024,7 +17024,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "pompadour",
-      "translation": "",
+      "translation": "蓬巴杜头",
       "start": 120540,
       "end": 120551,
       "line": 1,
@@ -17035,7 +17035,7 @@
       "recordId": "505:4aaf7fcdea3d69177d2b",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:120581:120588:4c4d6bafaadd",
@@ -18364,7 +18364,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "fur",
-      "translation": "",
+      "translation": "毛皮",
       "start": 123578,
       "end": 123583,
       "line": 1,
@@ -18375,7 +18375,7 @@
       "recordId": "505:a3f5ba1ee920fac75e65",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:123589:123595:0025d9c7f6d6",
@@ -18384,7 +18384,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "pelt",
-      "translation": "",
+      "translation": "皮毛",
       "start": 123589,
       "end": 123595,
       "line": 1,
@@ -18395,7 +18395,7 @@
       "recordId": "505:bb66337b2f8e0ca08221",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:123596:123602:09d5f620386e",
@@ -18404,7 +18404,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "coat",
-      "translation": "",
+      "translation": "毛皮",
       "start": 123596,
       "end": 123602,
       "line": 1,
@@ -18415,7 +18415,7 @@
       "recordId": "505:8852a5dd029a300f5989",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:123666:123674:39cbaa68e8ae",
@@ -18424,7 +18424,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "scales",
-      "translation": "",
+      "translation": "鳞片",
       "start": 123666,
       "end": 123674,
       "line": 1,
@@ -18435,7 +18435,7 @@
       "recordId": "505:d588b0b5a8b263ccd36d",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:123680:123688:7e51aa7f63f5",
@@ -18444,7 +18444,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "plates",
-      "translation": "",
+      "translation": "鳞甲",
       "start": 123680,
       "end": 123688,
       "line": 1,
@@ -18455,7 +18455,7 @@
       "recordId": "505:1dc32275bf04c6cf95cd",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:123689:123698:0a47a703a102",
@@ -18464,7 +18464,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "laminae",
-      "translation": "",
+      "translation": "薄鳞",
       "start": 123689,
       "end": 123698,
       "line": 1,
@@ -18475,7 +18475,7 @@
       "recordId": "505:c3c24e9fd9f6db5920de",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:123759:123764:3f95edc0399d",
@@ -18484,7 +18484,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "goo",
-      "translation": "",
+      "translation": "黏液",
       "start": 123759,
       "end": 123764,
       "line": 1,
@@ -18495,7 +18495,7 @@
       "recordId": "505:2ae1ebc56823e124c348",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:123765:123775:0365e5d66911",
@@ -18504,7 +18504,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "membrane",
-      "translation": "",
+      "translation": "薄膜",
       "start": 123765,
       "end": 123775,
       "line": 1,
@@ -18515,7 +18515,7 @@
       "recordId": "505:5eba277bb9f13c9cc447",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:123841:123851:de752f6fdd8b",
@@ -18524,7 +18524,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "feathers",
-      "translation": "",
+      "translation": "羽毛",
       "start": 123841,
       "end": 123851,
       "line": 1,
@@ -18535,7 +18535,7 @@
       "recordId": "505:6bfb11a6ccf120fa91ba",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:123857:123866:7768cefa20b1",
@@ -18544,7 +18544,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "fringes",
-      "translation": "",
+      "translation": "羽饰",
       "start": 123857,
       "end": 123866,
       "line": 1,
@@ -18555,7 +18555,7 @@
       "recordId": "505:7db2ab5041ea6978fea8",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:123867:123875:7930ad5af6c3",
@@ -18564,7 +18564,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "plumes",
-      "translation": "",
+      "translation": "翎羽",
       "start": 123867,
       "end": 123875,
       "line": 1,
@@ -18575,7 +18575,7 @@
       "recordId": "505:c8f118e8c179428ccd5f",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:123939:123947:4b21a818571b",
@@ -18584,7 +18584,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "chitin",
-      "translation": "",
+      "translation": "几丁质",
       "start": 123939,
       "end": 123947,
       "line": 1,
@@ -18595,7 +18595,7 @@
       "recordId": "505:f37b9b95bd58e5e9aca4",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:123953:123960:e3aa3ff7e2c6",
@@ -18604,7 +18604,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "armor",
-      "translation": "",
+      "translation": "甲壳",
       "start": 123953,
       "end": 123960,
       "line": 1,
@@ -18615,7 +18615,7 @@
       "recordId": "505:ec784f619d8295877cd6",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:123961:123971:b3c21b21e2a2",
@@ -18624,7 +18624,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "carapace",
-      "translation": "",
+      "translation": "背甲",
       "start": 123961,
       "end": 123971,
       "line": 1,
@@ -18635,7 +18635,7 @@
       "recordId": "505:1d1f05d2c790a7b14ede",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:124033:124039:d0cb2acd0739",
@@ -18724,7 +18724,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "latex",
-      "translation": "",
+      "translation": "乳胶",
       "start": 124100,
       "end": 124107,
       "line": 1,
@@ -18735,7 +18735,7 @@
       "recordId": "505:7e277aedfad8e5d219a3",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:124108:124116:386a231f3dfd",
@@ -19344,7 +19344,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "curvy ",
-      "translation": "",
+      "translation": "富有曲线美的",
       "start": 124894,
       "end": 124902,
       "line": 1,
@@ -19355,7 +19355,7 @@
       "recordId": "505:b0de2e52f1263aecb663",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:124913:124927:23eb1262f890",
@@ -19364,7 +19364,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "well-formed ",
-      "translation": "格式正确",
+      "translation": "线条优美的",
       "start": 124913,
       "end": 124927,
       "line": 1,
@@ -19384,7 +19384,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "pleasant ",
-      "translation": "愉快",
+      "translation": "匀称迷人的",
       "start": 124936,
       "end": 124947,
       "line": 1,
@@ -19444,7 +19444,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "ample ",
-      "translation": "充足的",
+      "translation": "丰满的",
       "start": 125020,
       "end": 125028,
       "line": 1,
@@ -19524,7 +19524,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "waspish ",
-      "translation": "易怒的；暴躁的",
+      "translation": "曲线优美的",
       "start": 125119,
       "end": 125129,
       "line": 1,
@@ -19564,7 +19564,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "curvy ",
-      "translation": "",
+      "translation": "富有曲线美的",
       "start": 125158,
       "end": 125166,
       "line": 1,
@@ -19575,7 +19575,7 @@
       "recordId": "505:1c0a91e8e51f49d0ad03",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:125175:125182:8ce1af600f48",
@@ -20444,7 +20444,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "full",
-      "translation": "",
+      "translation": "丰满的",
       "start": 126833,
       "end": 126839,
       "line": 1,
@@ -20455,7 +20455,7 @@
       "recordId": "505:c4bfc4bb389acaceef1f",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:126848:126855:2e2c3ea1afaa",
@@ -21004,7 +21004,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "lip",
-      "translation": "",
+      "translation": "嘴唇",
       "start": 127594,
       "end": 127599,
       "line": 1,
@@ -21015,7 +21015,7 @@
       "recordId": "505:969a6943af9c36fd0d58",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:127612:127617:7d72878c2a31",
@@ -21024,7 +21024,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "lip",
-      "translation": "",
+      "translation": "嘴唇",
       "start": 127612,
       "end": 127617,
       "line": 1,
@@ -21035,7 +21035,7 @@
       "recordId": "505:0a5d8ac192cd470af8d3",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:127630:127635:7d72878c2a31",
@@ -21044,7 +21044,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "lip",
-      "translation": "",
+      "translation": "嘴唇",
       "start": 127630,
       "end": 127635,
       "line": 1,
@@ -21055,7 +21055,7 @@
       "recordId": "505:22e84081e877035786e7",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:127648:127653:7d72878c2a31",
@@ -21064,7 +21064,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "lip",
-      "translation": "",
+      "translation": "嘴唇",
       "start": 127648,
       "end": 127653,
       "line": 1,
@@ -21075,7 +21075,7 @@
       "recordId": "505:c4e0919870f1c73ae767",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:127676:127684:81cebb9e8bd9",
@@ -21084,7 +21084,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "pillow",
-      "translation": "",
+      "translation": "柔唇",
       "start": 127676,
       "end": 127684,
       "line": 1,
@@ -21095,7 +21095,7 @@
       "recordId": "505:996710ba41563cb6ed53",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:127705:127713:3b98c9f72561",
@@ -21124,7 +21124,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "dick-sucker",
-      "translation": "",
+      "translation": "吸吮唇",
       "start": 127813,
       "end": 127826,
       "line": 1,
@@ -21135,7 +21135,7 @@
       "recordId": "505:5ca0449f576e791c2443",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:127924:127937:24a9f0133a99",
@@ -21204,7 +21204,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "fuck-pillow",
-      "translation": "",
+      "translation": "淫荡柔唇",
       "start": 128134,
       "end": 128147,
       "line": 1,
@@ -21215,7 +21215,7 @@
       "recordId": "505:efea6b643c2f0ac3d9a8",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:128204:128223:d4f781e711e1",
@@ -21244,7 +21244,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "pleasure-pillow",
-      "translation": "",
+      "translation": "欢愉柔唇",
       "start": 128280,
       "end": 128297,
       "line": 1,
@@ -21255,7 +21255,7 @@
       "recordId": "505:d5e17295847eacfc569f",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:128300:128302:da39a3ee5e6b",
@@ -21384,7 +21384,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "large",
-      "translation": "",
+      "translation": "宽大的",
       "start": 128479,
       "end": 128486,
       "line": 1,
@@ -21395,7 +21395,7 @@
       "recordId": "505:3649445dd68702b97547",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:128487:128497:84d528e185f8",
@@ -22064,7 +22064,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "large",
-      "translation": "",
+      "translation": "宽大的",
       "start": 129741,
       "end": 129748,
       "line": 1,
@@ -22075,7 +22075,7 @@
       "recordId": "505:f33e925955b32d150e08",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:129749:129756:7e06da1fac88",
@@ -22104,7 +22104,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "human",
-      "translation": "",
+      "translation": "人类的",
       "start": 129898,
       "end": 129905,
       "line": 1,
@@ -22115,7 +22115,7 @@
       "recordId": "505:e9bf04960767c3d3e670",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:129958:129965:d787f56b0809",
@@ -22124,7 +22124,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "human",
-      "translation": "",
+      "translation": "人类的",
       "start": 129958,
       "end": 129965,
       "line": 1,
@@ -22135,7 +22135,7 @@
       "recordId": "505:8192ca1a4d0dd804da66",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:129966:129973:d787f56b0809",
@@ -22144,7 +22144,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "human",
-      "translation": "",
+      "translation": "人类的",
       "start": 129966,
       "end": 129973,
       "line": 1,
@@ -22155,7 +22155,7 @@
       "recordId": "505:c422b00360b9cee735ea",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:129982:129992:d0db58d3de1d",
@@ -22324,7 +22324,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "cute",
-      "translation": "",
+      "translation": "小巧可爱的",
       "start": 130215,
       "end": 130221,
       "line": 1,
@@ -22335,7 +22335,7 @@
       "recordId": "505:1ccd0ddfa28c2ee2452f",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:130222:130230:e2de877a24be",
@@ -22504,7 +22504,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "cute",
-      "translation": "",
+      "translation": "小巧可爱的",
       "start": 130465,
       "end": 130471,
       "line": 1,
@@ -22515,7 +22515,7 @@
       "recordId": "505:5ba53f74a72a70c9a026",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:130472:130481:554c3e00a731",
@@ -22584,7 +22584,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "cute",
-      "translation": "",
+      "translation": "小巧可爱的",
       "start": 130546,
       "end": 130552,
       "line": 1,
@@ -22595,7 +22595,7 @@
       "recordId": "505:5c57666ee9d1a3cf3f8b",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:130596:130607:fdb78ebc8157",
@@ -23184,7 +23184,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "tongue",
-      "translation": "",
+      "translation": "舌头",
       "start": 131430,
       "end": 131438,
       "line": 1,
@@ -23195,7 +23195,7 @@
       "recordId": "505:dceabd3526ca5a6c11d2",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:131442:131444:da39a3ee5e6b",
@@ -23224,7 +23224,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "proboscis",
-      "translation": "",
+      "translation": "口器",
       "start": 131510,
       "end": 131521,
       "line": 1,
@@ -23235,7 +23235,7 @@
       "recordId": "505:b9a89ba9c150a416fedc",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:131536:131539:b858cb282617",
@@ -26184,7 +26184,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "muzzle-",
-      "translation": "",
+      "translation": "吻部",
       "start": 137014,
       "end": 137023,
       "line": 1,
@@ -26195,7 +26195,7 @@
       "recordId": "505:fd7c8c2103bc06f9d2f6",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:137024:137034:178725201a38",
@@ -26344,7 +26344,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "tail",
-      "translation": "",
+      "translation": "尾巴",
       "start": 137510,
       "end": 137516,
       "line": 1,
@@ -26355,7 +26355,7 @@
       "recordId": "505:f82047096bbd3cf0d45e",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:137520:137522:da39a3ee5e6b",
@@ -26384,7 +26384,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "twitching",
-      "translation": "",
+      "translation": "轻颤的",
       "start": 137578,
       "end": 137589,
       "line": 1,
@@ -26395,7 +26395,7 @@
       "recordId": "505:bbb725f06de86b044964",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:137590:137603:2f94feda3624",
@@ -26464,7 +26464,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "bunny",
-      "translation": "",
+      "translation": "兔尾般的",
       "start": 137620,
       "end": 137627,
       "line": 1,
@@ -26475,7 +26475,7 @@
       "recordId": "505:83f1f3e484284d34a6d9",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:137628:137636:d9d71ab71893",
@@ -26764,7 +26764,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "scorpion-like",
-      "translation": "",
+      "translation": "蝎尾般的",
       "start": 137922,
       "end": 137937,
       "line": 1,
@@ -26775,7 +26775,7 @@
       "recordId": "505:1a1c9a33a767c0d9168b",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:137978:137986:0e5f43e960f5",
@@ -26844,7 +26844,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "spade-tipped",
-      "translation": "",
+      "translation": "桃心尾尖的",
       "start": 138049,
       "end": 138063,
       "line": 1,
@@ -26855,7 +26855,7 @@
       "recordId": "505:f015cd1fe4224edf0da3",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:138064:138075:ffba0500f395",
@@ -26864,7 +26864,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "whip-like",
-      "translation": "",
+      "translation": "鞭状的",
       "start": 138064,
       "end": 138075,
       "line": 1,
@@ -26875,7 +26875,7 @@
       "recordId": "505:919fc6bddfc1b2c80c0c",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:138076:138085:792109690dd0",
@@ -26884,7 +26884,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "inhuman",
-      "translation": "",
+      "translation": "非人的",
       "start": 138076,
       "end": 138085,
       "line": 1,
@@ -26895,7 +26895,7 @@
       "recordId": "505:6869bf4ade88492225a5",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:138155:138166:9812623e342f",
@@ -26904,7 +26904,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "reptilian",
-      "translation": "",
+      "translation": "爬行类",
       "start": 138155,
       "end": 138166,
       "line": 1,
@@ -26915,7 +26915,7 @@
       "recordId": "505:16a436d734a5ea8fbbe3",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:138167:138180:551418955636",
@@ -26924,7 +26924,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "lizard-like",
-      "translation": "",
+      "translation": "蜥蜴般的",
       "start": 138167,
       "end": 138180,
       "line": 1,
@@ -26935,7 +26935,7 @@
       "recordId": "505:25ee70e5fd522f73bc8b",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:138219:138226:27ee58b89730",
@@ -26964,7 +26964,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "goat-like",
-      "translation": "",
+      "translation": "山羊般的",
       "start": 138227,
       "end": 138238,
       "line": 1,
@@ -26975,7 +26975,7 @@
       "recordId": "505:727610e356b9da22e4cd",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:138239:138245:162d15a0c695",
@@ -27024,7 +27024,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "reptilian",
-      "translation": "",
+      "translation": "爬行类",
       "start": 138297,
       "end": 138308,
       "line": 1,
@@ -27035,7 +27035,7 @@
       "recordId": "505:63c0838151e68b81b036",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:138309:138318:c1740b86d8a8",
@@ -27044,7 +27044,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "armored",
-      "translation": "",
+      "translation": "覆甲的",
       "start": 138309,
       "end": 138318,
       "line": 1,
@@ -27055,7 +27055,7 @@
       "recordId": "505:5f7d889ddb758d7404af",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:138319:138327:c46ef4fc2bf5",
@@ -27204,7 +27204,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "fox",
-      "translation": "",
+      "translation": "狐狸般的",
       "start": 138514,
       "end": 138519,
       "line": 1,
@@ -27215,7 +27215,7 @@
       "recordId": "505:0d532faaaab8a3ffd1b5",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:138560:138568:1611726adc52",
@@ -27244,7 +27244,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "wolf-like",
-      "translation": "",
+      "translation": "狼尾般的",
       "start": 138569,
       "end": 138580,
       "line": 1,
@@ -27255,7 +27255,7 @@
       "recordId": "505:70c35c8bc393c70c4283",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:138581:138587:a3cb738850fa",
@@ -27264,7 +27264,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "wolf",
-      "translation": "",
+      "translation": "狼尾",
       "start": 138581,
       "end": 138587,
       "line": 1,
@@ -27275,7 +27275,7 @@
       "recordId": "505:0d599f26ed53376db9e7",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:138630:138640:8d85e3583fb3",
@@ -27324,7 +27324,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "reptilian",
-      "translation": "",
+      "translation": "爬行类",
       "start": 138655,
       "end": 138666,
       "line": 1,
@@ -27335,7 +27335,7 @@
       "recordId": "505:f4f9837378d74637b427",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:138667:138676:46544770786a",
@@ -27384,7 +27384,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "mousey",
-      "translation": "",
+      "translation": "鼠尾般的",
       "start": 138724,
       "end": 138732,
       "line": 1,
@@ -27395,7 +27395,7 @@
       "recordId": "505:c5b6b04d544eca890809",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:138733:138745:87269c1831d5",
@@ -27404,7 +27404,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "mouse-like",
-      "translation": "",
+      "translation": "小鼠般的",
       "start": 138733,
       "end": 138745,
       "line": 1,
@@ -27415,7 +27415,7 @@
       "recordId": "505:cdcad316401bc7ef0d2f",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:138746:138752:c62a1190b91b",
@@ -27424,7 +27424,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "cute",
-      "translation": "",
+      "translation": "可爱的",
       "start": 138746,
       "end": 138752,
       "line": 1,
@@ -27435,7 +27435,7 @@
       "recordId": "505:c3ae5f85d9a20f011773",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:138792:138803:9812623e342f",
@@ -27444,7 +27444,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "reptilian",
-      "translation": "",
+      "translation": "爬行类",
       "start": 138792,
       "end": 138803,
       "line": 1,
@@ -27455,7 +27455,7 @@
       "recordId": "505:b5c1b5f53e4e83aac377",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:138804:138816:32703b9e6015",
@@ -27464,7 +27464,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "snake-like",
-      "translation": "",
+      "translation": "蛇尾般的",
       "start": 138804,
       "end": 138816,
       "line": 1,
@@ -27475,7 +27475,7 @@
       "recordId": "505:19908521ec627d1706d4",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:138817:138826:60a316299dfb",
@@ -27484,7 +27484,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "serpent",
-      "translation": "",
+      "translation": "长蛇般的",
       "start": 138817,
       "end": 138826,
       "line": 1,
@@ -27495,7 +27495,7 @@
       "recordId": "505:f0c7ca1898fac87ab8cf",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:138868:138874:f6f4ab7964bb",
@@ -27504,7 +27504,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "deer",
-      "translation": "",
+      "translation": "鹿尾般的",
       "start": 138868,
       "end": 138874,
       "line": 1,
@@ -27515,7 +27515,7 @@
       "recordId": "505:d0aea71b4ce9d0bd84f2",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:138875:138883:6c6dc66467db",
@@ -27524,7 +27524,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "tufted",
-      "translation": "",
+      "translation": "簇毛尾",
       "start": 138875,
       "end": 138883,
       "line": 1,
@@ -27535,7 +27535,7 @@
       "recordId": "505:ce790163626819a9829c",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:138884:138890:c62a1190b91b",
@@ -27544,7 +27544,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "cute",
-      "translation": "",
+      "translation": "可爱的",
       "start": 138884,
       "end": 138890,
       "line": 1,
@@ -27555,7 +27555,7 @@
       "recordId": "505:9727b853a4b9c8601211",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:138891:138899:d9d71ab71893",
@@ -27604,7 +27604,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "tadpole-like",
-      "translation": "",
+      "translation": "蝌蚪状的",
       "start": 138945,
       "end": 138959,
       "line": 1,
@@ -27615,7 +27615,7 @@
       "recordId": "505:32d653cdbfeadf843033",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:138960:138967:a0f4ea7d9149",
@@ -27624,7 +27624,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "short",
-      "translation": "",
+      "translation": "短短的",
       "start": 138960,
       "end": 138967,
       "line": 1,
@@ -27635,7 +27635,7 @@
       "recordId": "505:699c25d794d9ca8af367",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:138968:138975:0064c8cccecf",
@@ -27664,7 +27664,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "nubbed",
-      "translation": "",
+      "translation": "短钝的",
       "start": 138976,
       "end": 138984,
       "line": 1,
@@ -27675,7 +27675,7 @@
       "recordId": "505:5ad499a3331d6174b1de",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:139024:139031:9e1c10c4d770",
@@ -27684,7 +27684,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "swine",
-      "translation": "",
+      "translation": "猪尾般的",
       "start": 139024,
       "end": 139031,
       "line": 1,
@@ -27695,7 +27695,7 @@
       "recordId": "505:d8677ce2ead1ab3aaf65",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:139032:139042:805175b9ddf3",
@@ -27704,7 +27704,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "pig-like",
-      "translation": "",
+      "translation": "小猪般的",
       "start": 139032,
       "end": 139042,
       "line": 1,
@@ -27715,7 +27715,7 @@
       "recordId": "505:5fcf17ac96e4a96616c7",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:139082:139089:6525f2e663e8",
@@ -27744,7 +27744,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "sheep-like",
-      "translation": "",
+      "translation": "绵羊般的",
       "start": 139090,
       "end": 139102,
       "line": 1,
@@ -27755,7 +27755,7 @@
       "recordId": "505:bc7cdddac454a56565cb",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:139142:139149:fd6b61171335",
@@ -27784,7 +27784,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "hyena-like",
-      "translation": "",
+      "translation": "鬣狗般的",
       "start": 139150,
       "end": 139162,
       "line": 1,
@@ -27795,7 +27795,7 @@
       "recordId": "505:b8251a1bae79934ade53",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:139163:139170:a0f4ea7d9149",
@@ -27804,7 +27804,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "short",
-      "translation": "",
+      "translation": "短短的",
       "start": 139163,
       "end": 139170,
       "line": 1,
@@ -27815,7 +27815,7 @@
       "recordId": "505:457590c782e82aec8fb8",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:139215:139222:8fb4cd183e25",
@@ -27844,7 +27844,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "reptilian",
-      "translation": "",
+      "translation": "爬行类",
       "start": 139223,
       "end": 139234,
       "line": 1,
@@ -27855,7 +27855,7 @@
       "recordId": "505:f62091e6dad2771ff2ef",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:139286:139301:d54c1c2e62f4",
@@ -27864,7 +27864,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "aurora-tipped",
-      "translation": "",
+      "translation": "极光尾尖的",
       "start": 139286,
       "end": 139301,
       "line": 1,
@@ -27875,7 +27875,7 @@
       "recordId": "505:b25340438bc1027c8cd9",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:139302:139307:d5430592b81e",
@@ -28024,7 +28024,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "short",
-      "translation": "",
+      "translation": "短短的",
       "start": 139523,
       "end": 139530,
       "line": 1,
@@ -28035,7 +28035,7 @@
       "recordId": "505:d6f7263fa6aeca8ea26e",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:139531:139539:d9d71ab71893",
@@ -29324,7 +29324,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "ear",
-      "translation": "",
+      "translation": "耳朵",
       "start": 141951,
       "end": 141956,
       "line": 1,
@@ -29335,7 +29335,7 @@
       "recordId": "505:58a483fc082eacbb0a4a",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:141960:141962:da39a3ee5e6b",
@@ -29364,7 +29364,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "pointed",
-      "translation": "",
+      "translation": "尖尖的",
       "start": 142034,
       "end": 142043,
       "line": 1,
@@ -29375,7 +29375,7 @@
       "recordId": "505:7a45bba4b6d293db0458",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:142044:142054:93c5e2e137b8",
@@ -29384,7 +29384,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "upraised",
-      "translation": "",
+      "translation": "竖起的",
       "start": 142044,
       "end": 142054,
       "line": 1,
@@ -29395,7 +29395,7 @@
       "recordId": "505:22bd03ddeb125fac0bbb",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:142055:142068:a2ce983b8205",
@@ -29404,7 +29404,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "anubis-like",
-      "translation": "",
+      "translation": "阿努比斯般的",
       "start": 142055,
       "end": 142068,
       "line": 1,
@@ -29415,7 +29415,7 @@
       "recordId": "505:0a8ad34c93b1bc2991d8",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:142080:142087:27ee58b89730",
@@ -29484,7 +29484,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "inhuman",
-      "translation": "",
+      "translation": "非人的",
       "start": 142150,
       "end": 142159,
       "line": 1,
@@ -29495,7 +29495,7 @@
       "recordId": "505:c02124a265adef2623b2",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:142171:142178:27ee58b89730",
@@ -29584,7 +29584,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "floppy",
-      "translation": "",
+      "translation": "垂落的",
       "start": 142249,
       "end": 142257,
       "line": 1,
@@ -29595,7 +29595,7 @@
       "recordId": "505:d356e22bc9f9645e8449",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:142269:142284:56cea2e8d8c5",
@@ -29624,7 +29624,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "pointed",
-      "translation": "",
+      "translation": "尖尖的",
       "start": 142325,
       "end": 142334,
       "line": 1,
@@ -29635,7 +29635,7 @@
       "recordId": "505:3e28978a7820005c824f",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:142335:142343:0e5f43e960f5",
@@ -29724,7 +29724,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "reptilian",
-      "translation": "",
+      "translation": "爬行类",
       "start": 142457,
       "end": 142468,
       "line": 1,
@@ -29735,7 +29735,7 @@
       "recordId": "505:d4761d4206739086e6cb",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:142469:142476:89f6229a11ac",
@@ -29764,7 +29764,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "circular",
-      "translation": "",
+      "translation": "圆圆的",
       "start": 142477,
       "end": 142487,
       "line": 1,
@@ -29775,7 +29775,7 @@
       "recordId": "505:b15dedbf8e836331c55e",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:142488:142493:348a3c4a81ea",
@@ -29784,7 +29784,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "dot",
-      "translation": "",
+      "translation": "小圆点般",
       "start": 142488,
       "end": 142493,
       "line": 1,
@@ -29795,7 +29795,7 @@
       "recordId": "505:9dbc6b2e8d3addf093a0",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:142494:142502:99d72c7fc3e2",
@@ -29804,7 +29804,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "hidden",
-      "translation": "",
+      "translation": "隐藏的",
       "start": 142494,
       "end": 142502,
       "line": 1,
@@ -29815,7 +29815,7 @@
       "recordId": "505:99eac93c8380c93cfd6d",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:142543:142550:8bb4ebd4c9c2",
@@ -29824,7 +29824,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "bunny",
-      "translation": "",
+      "translation": "兔儿般的",
       "start": 142543,
       "end": 142550,
       "line": 1,
@@ -29835,7 +29835,7 @@
       "recordId": "505:9a70f51c7024ab936824",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:142551:142564:2f94feda3624",
@@ -29884,7 +29884,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "floppy",
-      "translation": "",
+      "translation": "垂落的",
       "start": 142574,
       "end": 142582,
       "line": 1,
@@ -29895,7 +29895,7 @@
       "recordId": "505:07d31e1a2db3c8d0fd01",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:142594:142601:27ee58b89730",
@@ -29964,7 +29964,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "oval-shaped",
-      "translation": "",
+      "translation": "椭圆形的",
       "start": 142694,
       "end": 142707,
       "line": 1,
@@ -29975,7 +29975,7 @@
       "recordId": "505:be321d0195eb309b6db6",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:142708:142720:b24790884507",
@@ -29984,7 +29984,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "elliptical",
-      "translation": "",
+      "translation": "椭圆状的",
       "start": 142708,
       "end": 142720,
       "line": 1,
@@ -29995,7 +29995,7 @@
       "recordId": "505:1a1b4cac76eda74236ef",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:142721:142730:82fce6be3378",
@@ -30004,7 +30004,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "pointed",
-      "translation": "",
+      "translation": "尖尖的",
       "start": 142721,
       "end": 142730,
       "line": 1,
@@ -30015,7 +30015,7 @@
       "recordId": "505:3b617a47fdc5b7f2baff",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:142742:142749:27ee58b89730",
@@ -30084,7 +30084,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "pointed",
-      "translation": "",
+      "translation": "尖尖的",
       "start": 142812,
       "end": 142821,
       "line": 1,
@@ -30095,7 +30095,7 @@
       "recordId": "505:b73b2ddf45e728223778",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:142822:142834:4851a9344420",
@@ -30104,7 +30104,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "triangular",
-      "translation": "",
+      "translation": "三角形的",
       "start": 142822,
       "end": 142834,
       "line": 1,
@@ -30115,7 +30115,7 @@
       "recordId": "505:351e4cb28560e1be6b44",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:142846:142853:27ee58b89730",
@@ -30164,7 +30164,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "wolf-like",
-      "translation": "",
+      "translation": "狼耳般的",
       "start": 142903,
       "end": 142914,
       "line": 1,
@@ -30175,7 +30175,7 @@
       "recordId": "505:57e3199a9fba3c22f24d",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:142915:142924:82fce6be3378",
@@ -30184,7 +30184,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "pointed",
-      "translation": "",
+      "translation": "尖尖的",
       "start": 142915,
       "end": 142924,
       "line": 1,
@@ -30195,7 +30195,7 @@
       "recordId": "505:523a4ceb4cc58efd479c",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:142925:142937:4851a9344420",
@@ -30204,7 +30204,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "triangular",
-      "translation": "",
+      "translation": "三角形的",
       "start": 142925,
       "end": 142937,
       "line": 1,
@@ -30215,7 +30215,7 @@
       "recordId": "505:8ea4fa10dba1c6a3f3f2",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:142949:142956:27ee58b89730",
@@ -30264,7 +30264,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "demon-like",
-      "translation": "",
+      "translation": "恶魔般的",
       "start": 143008,
       "end": 143020,
       "line": 1,
@@ -30275,7 +30275,7 @@
       "recordId": "505:5e9496436f4a2c6e6cf9",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:143021:143029:546b9719ffdf",
@@ -30284,7 +30284,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "pointy",
-      "translation": "",
+      "translation": "尖尖的",
       "start": 143021,
       "end": 143029,
       "line": 1,
@@ -30295,7 +30295,7 @@
       "recordId": "505:d661aa637eaa3b6efb58",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:143030:143039:792109690dd0",
@@ -30304,7 +30304,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "inhuman",
-      "translation": "",
+      "translation": "非人的",
       "start": 143030,
       "end": 143039,
       "line": 1,
@@ -30315,7 +30315,7 @@
       "recordId": "505:883fc8f1d8f74620d9a7",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:143040:143049:82fce6be3378",
@@ -30324,7 +30324,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "pointed",
-      "translation": "",
+      "translation": "尖尖的",
       "start": 143040,
       "end": 143049,
       "line": 1,
@@ -30335,7 +30335,7 @@
       "recordId": "505:8ee9bed9e36776444600",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:143092:143102:8d85e3583fb3",
@@ -30384,7 +30384,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "fin-like",
-      "translation": "",
+      "translation": "鳍状的",
       "start": 143117,
       "end": 143127,
       "line": 1,
@@ -30395,7 +30395,7 @@
       "recordId": "505:a130ff8aa89fb19f2d0a",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:143128:143140:ef6af01ade11",
@@ -30404,7 +30404,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "fan-shaped",
-      "translation": "",
+      "translation": "扇形的",
       "start": 143128,
       "end": 143140,
       "line": 1,
@@ -30415,7 +30415,7 @@
       "recordId": "505:2eb6dd4572465ceb24cf",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:143188:143198:39d114079097",
@@ -30444,7 +30444,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "mousey",
-      "translation": "",
+      "translation": "鼠耳般的",
       "start": 143238,
       "end": 143246,
       "line": 1,
@@ -30455,7 +30455,7 @@
       "recordId": "505:33752c3c45f91f831d7e",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:143247:143259:87269c1831d5",
@@ -30464,7 +30464,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "mouse-like",
-      "translation": "",
+      "translation": "小鼠般的",
       "start": 143247,
       "end": 143259,
       "line": 1,
@@ -30475,7 +30475,7 @@
       "recordId": "505:26717f99a66059a2a31e",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:143260:143269:07389a777c1f",
@@ -30484,7 +30484,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "rounded",
-      "translation": "",
+      "translation": "圆润的",
       "start": 143260,
       "end": 143269,
       "line": 1,
@@ -30495,7 +30495,7 @@
       "recordId": "505:16944b1186d8a6edeaed",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:143270:143280:3c7f4b0f36f4",
@@ -30504,7 +30504,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "circular",
-      "translation": "",
+      "translation": "圆圆的",
       "start": 143270,
       "end": 143280,
       "line": 1,
@@ -30515,7 +30515,7 @@
       "recordId": "505:d69b05afa61f5c111f1e",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:143292:143299:27ee58b89730",
@@ -30564,7 +30564,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "orc",
-      "translation": "",
+      "translation": "兽人",
       "start": 143387,
       "end": 143392,
       "line": 1,
@@ -30575,7 +30575,7 @@
       "recordId": "505:61dd81d55e3b1a5d0e24",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:143393:143404:7a9b93cfa651",
@@ -30584,7 +30584,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "sensitive",
-      "translation": "",
+      "translation": "敏感的",
       "start": 143393,
       "end": 143404,
       "line": 1,
@@ -30595,7 +30595,7 @@
       "recordId": "505:287555109bc195bdac5e",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:143405:143413:546b9719ffdf",
@@ -30604,7 +30604,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "pointy",
-      "translation": "",
+      "translation": "尖尖的",
       "start": 143405,
       "end": 143413,
       "line": 1,
@@ -30615,7 +30615,7 @@
       "recordId": "505:c4a6a7126189fe7e5788",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:143414:143422:fec92eadfbbc",
@@ -30624,7 +30624,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "orcish",
-      "translation": "",
+      "translation": "兽人般的",
       "start": 143414,
       "end": 143422,
       "line": 1,
@@ -30635,7 +30635,7 @@
       "recordId": "505:16d2fd64b12c4bcb4495",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:143425:143432:5937e429d134",
@@ -30644,7 +30644,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "elven",
-      "translation": "",
+      "translation": "精灵般的",
       "start": 143425,
       "end": 143432,
       "line": 1,
@@ -30655,7 +30655,7 @@
       "recordId": "505:27d31d7c18631948cc02",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:143433:143444:7a9b93cfa651",
@@ -30664,7 +30664,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "sensitive",
-      "translation": "",
+      "translation": "敏感的",
       "start": 143433,
       "end": 143444,
       "line": 1,
@@ -30675,7 +30675,7 @@
       "recordId": "505:d899c674104596e881ba",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:143445:143453:546b9719ffdf",
@@ -30684,7 +30684,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "pointy",
-      "translation": "",
+      "translation": "尖尖的",
       "start": 143445,
       "end": 143453,
       "line": 1,
@@ -30695,7 +30695,7 @@
       "recordId": "505:796d2d8fd9e93a61c2b0",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:143454:143462:b29bdd110d40",
@@ -30704,7 +30704,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "elvish",
-      "translation": "",
+      "translation": "精灵似的",
       "start": 143454,
       "end": 143462,
       "line": 1,
@@ -30715,7 +30715,7 @@
       "recordId": "505:bc3639d07336f217fe4c",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:143501:143512:40a4cd267215",
@@ -30724,7 +30724,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "amphibian",
-      "translation": "",
+      "translation": "两栖类",
       "start": 143501,
       "end": 143512,
       "line": 1,
@@ -30735,7 +30735,7 @@
       "recordId": "505:c8010595693324e26100",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:143513:143524:f2b6cf53e3f5",
@@ -30744,7 +30744,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "frog-like",
-      "translation": "",
+      "translation": "蛙类般的",
       "start": 143513,
       "end": 143524,
       "line": 1,
@@ -30755,7 +30755,7 @@
       "recordId": "505:82dbed0acceb9efea028",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:143525:143530:348a3c4a81ea",
@@ -30764,7 +30764,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "dot",
-      "translation": "",
+      "translation": "小圆点般",
       "start": 143525,
       "end": 143530,
       "line": 1,
@@ -30775,7 +30775,7 @@
       "recordId": "505:aee31accb526a2c5def4",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:143531:143539:99d72c7fc3e2",
@@ -30784,7 +30784,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "hidden",
-      "translation": "",
+      "translation": "隐藏的",
       "start": 143531,
       "end": 143539,
       "line": 1,
@@ -30795,7 +30795,7 @@
       "recordId": "505:32c00dda63054f4d8d6c",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:143579:143588:82fce6be3378",
@@ -30804,7 +30804,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "pointed",
-      "translation": "",
+      "translation": "尖尖的",
       "start": 143579,
       "end": 143588,
       "line": 1,
@@ -30815,7 +30815,7 @@
       "recordId": "505:cb3af4ca88370c78c775",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:143589:143600:3749b337c2cb",
@@ -30824,7 +30824,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "sail-like",
-      "translation": "",
+      "translation": "帆状的",
       "start": 143589,
       "end": 143600,
       "line": 1,
@@ -30835,7 +30835,7 @@
       "recordId": "505:d68a4c2dd820613a2b72",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:143601:143609:d2495276d94c",
@@ -30844,7 +30844,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "finned",
-      "translation": "",
+      "translation": "鳍状的",
       "start": 143601,
       "end": 143609,
       "line": 1,
@@ -30855,7 +30855,7 @@
       "recordId": "505:99f2f8ac609b49a76eab",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:143649:143656:9e1c10c4d770",
@@ -30864,7 +30864,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "swine",
-      "translation": "",
+      "translation": "猪耳般的",
       "start": 143649,
       "end": 143656,
       "line": 1,
@@ -30875,7 +30875,7 @@
       "recordId": "505:067be3fac0c71645e12a",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:143657:143667:805175b9ddf3",
@@ -30884,7 +30884,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "pig-like",
-      "translation": "",
+      "translation": "小猪般的",
       "start": 143657,
       "end": 143667,
       "line": 1,
@@ -30895,7 +30895,7 @@
       "recordId": "505:21a6c4ec38654f06e9e9",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:143668:143676:6ad4793404ac",
@@ -30904,7 +30904,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "floppy",
-      "translation": "",
+      "translation": "垂落的",
       "start": 143668,
       "end": 143676,
       "line": 1,
@@ -30915,7 +30915,7 @@
       "recordId": "505:e3b71346ec3477c3a9c7",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:143701:143708:e57ebff872c5",
@@ -30964,7 +30964,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "lamb-like",
-      "translation": "",
+      "translation": "小羊般的",
       "start": 143756,
       "end": 143767,
       "line": 1,
@@ -30975,7 +30975,7 @@
       "recordId": "505:8fd66143d461bc33d9c9",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:143768:143776:6ad4793404ac",
@@ -30984,7 +30984,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "floppy",
-      "translation": "",
+      "translation": "垂落的",
       "start": 143768,
       "end": 143776,
       "line": 1,
@@ -30995,7 +30995,7 @@
       "recordId": "505:890bffc0437cbefa95c5",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:143788:143803:56cea2e8d8c5",
@@ -31044,7 +31044,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "flickering",
-      "translation": "",
+      "translation": "轻颤的",
       "start": 143849,
       "end": 143861,
       "line": 1,
@@ -31055,7 +31055,7 @@
       "recordId": "505:869d9ac29d9347721dd1",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:143862:143870:6ad4793404ac",
@@ -31064,7 +31064,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "floppy",
-      "translation": "",
+      "translation": "垂落的",
       "start": 143862,
       "end": 143870,
       "line": 1,
@@ -31075,7 +31075,7 @@
       "recordId": "505:6e0decc3997b95db179f",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:143882:143890:144a6e464a2f",
@@ -31144,7 +31144,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "unassuming",
-      "translation": "",
+      "translation": "朴素不起眼的",
       "start": 143952,
       "end": 143964,
       "line": 1,
@@ -31155,7 +31155,7 @@
       "recordId": "505:f980a6c0ff61daf2a213",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:144004:144011:fd6b61171335",
@@ -31184,7 +31184,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "hyena-like",
-      "translation": "",
+      "translation": "鬣狗般的",
       "start": 144012,
       "end": 144024,
       "line": 1,
@@ -31195,7 +31195,7 @@
       "recordId": "505:9fe95435d8251431b65f",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:144025:144032:a0f4ea7d9149",
@@ -31204,7 +31204,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "short",
-      "translation": "",
+      "translation": "短短的",
       "start": 144025,
       "end": 144032,
       "line": 1,
@@ -31215,7 +31215,7 @@
       "recordId": "505:306cded8d993645369cc",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:144033:144042:82fce6be3378",
@@ -31224,7 +31224,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "pointed",
-      "translation": "",
+      "translation": "尖尖的",
       "start": 144033,
       "end": 144042,
       "line": 1,
@@ -31235,7 +31235,7 @@
       "recordId": "505:eeb9da16a144385dc2f2",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:144087:144095:d2495276d94c",
@@ -31244,7 +31244,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "finned",
-      "translation": "",
+      "translation": "鳍状的",
       "start": 144087,
       "end": 144095,
       "line": 1,
@@ -31255,7 +31255,7 @@
       "recordId": "505:8ae2f7fcd646648bb3dd",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:144096:144105:48521f9ba9d1",
@@ -31264,7 +31264,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "frilled",
-      "translation": "",
+      "translation": "褶边状的",
       "start": 144096,
       "end": 144105,
       "line": 1,
@@ -31275,7 +31275,7 @@
       "recordId": "505:4c0a080be21bbbc8560d",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:144106:144113:a4ca49351a56",
@@ -31304,7 +31304,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "tri-pointed",
-      "translation": "",
+      "translation": "三尖状的",
       "start": 144114,
       "end": 144127,
       "line": 1,
@@ -31315,7 +31315,7 @@
       "recordId": "505:6b15b46a138ee9a3fd55",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:144170:144179:07389a777c1f",
@@ -31324,7 +31324,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "rounded",
-      "translation": "",
+      "translation": "圆润的",
       "start": 144170,
       "end": 144179,
       "line": 1,
@@ -31335,7 +31335,7 @@
       "recordId": "505:34827102fd9e486e4b6a",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:144180:144187:27ee58b89730",
@@ -31364,7 +31364,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "expressive",
-      "translation": "",
+      "translation": "灵动传神的",
       "start": 144188,
       "end": 144200,
       "line": 1,
@@ -31375,7 +31375,7 @@
       "recordId": "505:43aec872bd14d5a5e031",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:144241:144250:07389a777c1f",
@@ -31384,7 +31384,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "rounded",
-      "translation": "",
+      "translation": "圆润的",
       "start": 144241,
       "end": 144250,
       "line": 1,
@@ -31395,7 +31395,7 @@
       "recordId": "505:6fa0fcecb9f5614b1b12",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:144251:144262:4f9318649c76",
@@ -31404,7 +31404,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "bear-like",
-      "translation": "",
+      "translation": "熊耳般的",
       "start": 144251,
       "end": 144262,
       "line": 1,
@@ -31415,7 +31415,7 @@
       "recordId": "505:cd774d7cda897370c226",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:144300:144310:ae92eb888de4",
@@ -31464,7 +31464,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "feather-tipped",
-      "translation": "",
+      "translation": "羽尖的",
       "start": 144363,
       "end": 144379,
       "line": 1,
@@ -31475,7 +31475,7 @@
       "recordId": "505:413aeab04bfc78867816",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:144380:144395:f70799753584",
@@ -31484,7 +31484,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "feather-lined",
-      "translation": "",
+      "translation": "镶羽的",
       "start": 144380,
       "end": 144395,
       "line": 1,
@@ -31495,7 +31495,7 @@
       "recordId": "505:a1974efbde595fa0e1f8",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:144458:144470:29d33c2b912e",
@@ -31864,7 +31864,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "wing",
-      "translation": "",
+      "translation": "翅膀",
       "start": 145118,
       "end": 145124,
       "line": 1,
@@ -31875,7 +31875,7 @@
       "recordId": "505:9161f290755ef6abcd7c",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:145128:145130:da39a3ee5e6b",
@@ -31924,7 +31924,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "large",
-      "translation": "",
+      "translation": "宽大的",
       "start": 145224,
       "end": 145231,
       "line": 1,
@@ -31935,7 +31935,7 @@
       "recordId": "505:d8e9dc163f445e5eafb3",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:145232:145245:20c0049c5ebe",
@@ -32084,7 +32084,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "cute",
-      "translation": "",
+      "translation": "小巧可爱的",
       "start": 145406,
       "end": 145412,
       "line": 1,
@@ -32095,7 +32095,7 @@
       "recordId": "505:9dac1ae5e18d5aa80bdd",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:145414:145424:ae92eb888de4",
@@ -32124,7 +32124,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "imp-like",
-      "translation": "",
+      "translation": "小恶魔般的",
       "start": 145425,
       "end": 145435,
       "line": 1,
@@ -32135,7 +32135,7 @@
       "recordId": "505:ec945e5ddc645be20ead",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:145444:145451:5296d5cced2a",
@@ -32144,7 +32144,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "large",
-      "translation": "",
+      "translation": "宽大的",
       "start": 145444,
       "end": 145451,
       "line": 1,
@@ -32155,7 +32155,7 @@
       "recordId": "505:0e00c05e07770f1ee7f8",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:145452:145462:ae92eb888de4",
@@ -32284,7 +32284,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "large",
-      "translation": "",
+      "translation": "宽大的",
       "start": 145568,
       "end": 145575,
       "line": 1,
@@ -32295,7 +32295,7 @@
       "recordId": "505:6c95ebf0e2d78620aef4",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:145576:145588:b9809d246736",
@@ -32344,7 +32344,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "large",
-      "translation": "",
+      "translation": "宽大的",
       "start": 145649,
       "end": 145656,
       "line": 1,
@@ -32355,7 +32355,7 @@
       "recordId": "505:89d7274c91f4ed4bf446",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:145657:145668:fdb78ebc8157",
@@ -32424,7 +32424,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "short",
-      "translation": "",
+      "translation": "短小的",
       "start": 145775,
       "end": 145782,
       "line": 1,
@@ -32435,7 +32435,7 @@
       "recordId": "505:b8902e2231ef97f99af1",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:145783:145796:a131ba912b94",
@@ -32544,7 +32544,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "cute",
-      "translation": "",
+      "translation": "小巧可爱的",
       "start": 145846,
       "end": 145852,
       "line": 1,
@@ -32555,7 +32555,7 @@
       "recordId": "505:70c3513c938d7526d55e",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:145862:145869:5296d5cced2a",
@@ -32564,7 +32564,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "large",
-      "translation": "",
+      "translation": "宽大的",
       "start": 145862,
       "end": 145869,
       "line": 1,
@@ -32575,7 +32575,7 @@
       "recordId": "505:d8323136de5993506c47",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:145870:145883:a131ba912b94",
@@ -32944,7 +32944,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "large",
-      "translation": "",
+      "translation": "宽大的",
       "start": 146270,
       "end": 146277,
       "line": 1,
@@ -32955,7 +32955,7 @@
       "recordId": "505:4adb3ed5263177b5bb24",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:146278:146289:fdb78ebc8157",
@@ -33264,7 +33264,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "slithery",
-      "translation": "",
+      "translation": "滑溜的",
       "start": 146565,
       "end": 146575,
       "line": 1,
@@ -33275,7 +33275,7 @@
       "recordId": "505:fc01f47f1602568874c5",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:146628:146640:310b4d499a99",
@@ -33444,7 +33444,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "large",
-      "translation": "",
+      "translation": "宽大的",
       "start": 146835,
       "end": 146842,
       "line": 1,
@@ -33455,7 +33455,7 @@
       "recordId": "505:fde6f2897f0e8c11bec9",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:146843:146853:2630bc733d59",
@@ -33484,7 +33484,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "short",
-      "translation": "",
+      "translation": "短小的",
       "start": 146922,
       "end": 146929,
       "line": 1,
@@ -33495,7 +33495,7 @@
       "recordId": "505:8b0f343970ceb7420dac",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:146930:146937:89f6229a11ac",
@@ -33544,7 +33544,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "cute",
-      "translation": "",
+      "translation": "小巧可爱的",
       "start": 146953,
       "end": 146959,
       "line": 1,
@@ -33555,7 +33555,7 @@
       "recordId": "505:1fbcc4802f9bd460ef22",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:147026:147033:346e3ee198e9",
@@ -33564,7 +33564,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "lower",
-      "translation": "",
+      "translation": "低位",
       "start": 147026,
       "end": 147033,
       "line": 1,
@@ -33575,7 +33575,7 @@
       "recordId": "505:e180084f2d6c70d5b40c",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:147034:147039:36a883e762d4",
@@ -33584,7 +33584,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "low",
-      "translation": "",
+      "translation": "偏低的",
       "start": 147034,
       "end": 147039,
       "line": 1,
@@ -33595,7 +33595,7 @@
       "recordId": "505:8249238a0a75dfec6b82",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:147040:147048:0acc00688728",
@@ -33604,7 +33604,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "hipped",
-      "translation": "",
+      "translation": "臀侧的",
       "start": 147040,
       "end": 147048,
       "line": 1,
@@ -33615,7 +33615,7 @@
       "recordId": "505:3b305b2ba8e1cbd072dc",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:147146:147150:d3bc9a378daa",
@@ -33664,7 +33664,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "wing",
-      "translation": "",
+      "translation": "翅膀",
       "start": 147202,
       "end": 147208,
       "line": 1,
@@ -33675,7 +33675,7 @@
       "recordId": "505:a0a51b27481056ed7aa7",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:147218:147229:0ff1a3f03924",
@@ -39884,7 +39884,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "fruitful",
-      "translation": "",
+      "translation": "饱满多产的",
       "start": 158710,
       "end": 158720,
       "line": 1,
@@ -39895,7 +39895,7 @@
       "recordId": "505:445a49083c862da3010b",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:158733:158741:683d9942826a",
@@ -39904,7 +39904,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "fecund",
-      "translation": "",
+      "translation": "丰腴孕育的",
       "start": 158733,
       "end": 158741,
       "line": 1,
@@ -39915,7 +39915,7 @@
       "recordId": "505:7cb922ac3ae807bb8f80",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:158756:158767:382f475b9bc0",
@@ -39924,7 +39924,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "expectant",
-      "translation": "",
+      "translation": "微隆待产的",
       "start": 158756,
       "end": 158767,
       "line": 1,
@@ -39935,7 +39935,7 @@
       "recordId": "505:a27ff7c9ec5f80b4fa26",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:158780:158790:cc5d56abfd2d",
@@ -40304,7 +40304,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "large",
-      "translation": "",
+      "translation": "硕大的",
       "start": 159283,
       "end": 159290,
       "line": 1,
@@ -40315,7 +40315,7 @@
       "recordId": "505:f2e23b81ddc06ca49877",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:159303:159310:ce3c9d3f5006",
@@ -40384,7 +40384,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "pregnant-looking",
-      "translation": "",
+      "translation": "显怀的",
       "start": 159401,
       "end": 159419,
       "line": 1,
@@ -40395,7 +40395,7 @@
       "recordId": "505:100767be4c7ec56b8cbd",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:159441:159447:52e6d8ab8847",
@@ -40404,7 +40404,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "full",
-      "translation": "",
+      "translation": "饱满的",
       "start": 159441,
       "end": 159447,
       "line": 1,
@@ -40415,7 +40415,7 @@
       "recordId": "505:44203e37a15f99106076",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:159460:159467:f0590a6dd366",
@@ -40424,7 +40424,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "round",
-      "translation": "",
+      "translation": "圆滚滚的",
       "start": 159460,
       "end": 159467,
       "line": 1,
@@ -40435,7 +40435,7 @@
       "recordId": "505:217f46d233f7a99a93a5",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:159480:159487:9af59206b2b6",
@@ -40484,7 +40484,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "extensive",
-      "translation": "",
+      "translation": "高高隆起的",
       "start": 159531,
       "end": 159542,
       "line": 1,
@@ -40495,7 +40495,7 @@
       "recordId": "505:53059b6437bced738aed",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:159555:159566:0020db1b2cf1",
@@ -40524,7 +40524,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "inflated",
-      "translation": "",
+      "translation": "鼓胀的",
       "start": 159587,
       "end": 159597,
       "line": 1,
@@ -40535,7 +40535,7 @@
       "recordId": "505:826058e13420cc303090",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:159610:159621:adc09cdc4cc2",
@@ -40544,7 +40544,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "excessive",
-      "translation": "",
+      "translation": "过分膨大的",
       "start": 159610,
       "end": 159621,
       "line": 1,
@@ -40555,7 +40555,7 @@
       "recordId": "505:bc32dd83d5b9be5fe017",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:159634:159644:31f2f47ff48d",
@@ -40564,7 +40564,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "whopping",
-      "translation": "",
+      "translation": "硕大惊人的",
       "start": 159634,
       "end": 159644,
       "line": 1,
@@ -40575,7 +40575,7 @@
       "recordId": "505:f5cd72ac68a095b6cb6f",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:159665:159676:f3cbd8276420",
@@ -40644,7 +40644,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "over-inflated",
-      "translation": "",
+      "translation": "极度鼓胀的",
       "start": 159741,
       "end": 159756,
       "line": 1,
@@ -40655,7 +40655,7 @@
       "recordId": "505:e2174329a6d7aeb4163b",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:159769:159782:5f670c582dac",
@@ -40664,7 +40664,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "jumbo-sized",
-      "translation": "",
+      "translation": "巨型",
       "start": 159769,
       "end": 159782,
       "line": 1,
@@ -40675,7 +40675,7 @@
       "recordId": "505:6b2530c99a9d013f9076",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:159803:159819:d987bcd97a14",
@@ -40744,7 +40744,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "ginormous",
-      "translation": "",
+      "translation": "庞大无比的",
       "start": 159881,
       "end": 159892,
       "line": 1,
@@ -40755,7 +40755,7 @@
       "recordId": "505:3f786b7df5a782128404",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:159905:159920:14277b6bfd48",
@@ -40764,7 +40764,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "over-inflated",
-      "translation": "",
+      "translation": "极度鼓胀的",
       "start": 159905,
       "end": 159920,
       "line": 1,
@@ -40775,7 +40775,7 @@
       "recordId": "505:601de7206a0658c525cc",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:159933:159945:9dd1c4aef1b6",
@@ -40784,7 +40784,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "blimp-like",
-      "translation": "",
+      "translation": "气球般鼓胀的",
       "start": 159933,
       "end": 159945,
       "line": 1,
@@ -40795,7 +40795,7 @@
       "recordId": "505:f0ae164553923603d2fc",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:159985:159994:ab65230f1e43",
@@ -40804,7 +40804,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "stuffed",
-      "translation": "",
+      "translation": "塞得满满的",
       "start": 159985,
       "end": 159994,
       "line": 1,
@@ -40815,7 +40815,7 @@
       "recordId": "505:2762e15f06ead7712bff",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:160007:160016:269976bda5cc",
@@ -40924,7 +40924,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "cum-filled",
-      "translation": "",
+      "translation": "灌满精液的",
       "start": 160334,
       "end": 160346,
       "line": 1,
@@ -40935,7 +40935,7 @@
       "recordId": "505:55a2e1ca4e02ae4671c4",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:160347:160360:a0c64913595f",
@@ -40944,7 +40944,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "cum-bloated",
-      "translation": "",
+      "translation": "被精液撑胀的",
       "start": 160347,
       "end": 160360,
       "line": 1,
@@ -40955,7 +40955,7 @@
       "recordId": "505:46353c76d29cfc6b3a9b",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:160361:160375:ab092576116c",
@@ -40964,7 +40964,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "cum-inflated",
-      "translation": "",
+      "translation": "被精液灌胀的",
       "start": 160361,
       "end": 160375,
       "line": 1,
@@ -40975,7 +40975,7 @@
       "recordId": "505:1ef2fbd39b4e4cd07bf5",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:160376:160388:f51e97df243a",
@@ -40984,7 +40984,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "cum-packed",
-      "translation": "",
+      "translation": "填满精液的",
       "start": 160376,
       "end": 160388,
       "line": 1,
@@ -40995,7 +40995,7 @@
       "recordId": "505:d91ce53e31101909e061",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:160389:160402:5d83e450760c",
@@ -41004,7 +41004,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "jizz-jammed",
-      "translation": "",
+      "translation": "塞满浓精的",
       "start": 160389,
       "end": 160402,
       "line": 1,
@@ -41015,7 +41015,7 @@
       "recordId": "505:4b4e79cb751b1a0bd887",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:160403:160418:51a2b0fd7014",
@@ -41024,7 +41024,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "semen-stuffed",
-      "translation": "",
+      "translation": "满溢精液的",
       "start": 160403,
       "end": 160418,
       "line": 1,
@@ -41035,7 +41035,7 @@
       "recordId": "505:ace3ff1430e3db06ffd7",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:160454:160457:b858cb282617",
@@ -42764,7 +42764,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "average-sized",
-      "translation": "",
+      "translation": "中等大小的",
       "start": 163689,
       "end": 163704,
       "line": 1,
@@ -42775,7 +42775,7 @@
       "recordId": "505:0c4f5c9b5cc0c34b45c7",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:163712:163724:e659c0463b3d",
@@ -42784,7 +42784,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "coin-sized",
-      "translation": "",
+      "translation": "硬币大小的",
       "start": 163712,
       "end": 163724,
       "line": 1,
@@ -42795,7 +42795,7 @@
       "recordId": "505:976429ab15eaeb692663",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:163730:163743:3228bef76150",
@@ -42824,7 +42824,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "saucer-sized",
-      "translation": "",
+      "translation": "茶碟大小的",
       "start": 163749,
       "end": 163763,
       "line": 1,
@@ -42835,7 +42835,7 @@
       "recordId": "505:9b9761a43b4ffa1cfc39",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:163769:163792:203e2c00eae9",
@@ -42964,7 +42964,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "hallway-clearing",
-      "translation": "",
+      "translation": "走廊般宽阔的",
       "start": 163928,
       "end": 163946,
       "line": 1,
@@ -42975,7 +42975,7 @@
       "recordId": "505:8258efb67628043caf7d",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:163954:163968:446ef77c4bc2",
@@ -42984,7 +42984,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "room-filling",
-      "translation": "",
+      "translation": "填满房间的",
       "start": 163954,
       "end": 163968,
       "line": 1,
@@ -42995,7 +42995,7 @@
       "recordId": "505:ab0fe7b17187f0d3212e",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:163976:163994:7625fec90d6f",
@@ -43084,7 +43084,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "stadium-sized",
-      "translation": "",
+      "translation": "体育场大小的",
       "start": 164097,
       "end": 164112,
       "line": 1,
@@ -43095,7 +43095,7 @@
       "recordId": "505:469da50114197bfd3dfb",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:164122:164136:e6e80b8b4ba6",
@@ -43104,7 +43104,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "sky-scraping",
-      "translation": "",
+      "translation": "摩天楼般巨大的",
       "start": 164122,
       "end": 164136,
       "line": 1,
@@ -43115,7 +43115,7 @@
       "recordId": "505:5e58a6a37a2ae42e6962",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:164146:164165:38967d999c1b",
@@ -43124,7 +43124,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "airplane-catching",
-      "translation": "",
+      "translation": "足以兜住飞机的",
       "start": 164146,
       "end": 164165,
       "line": 1,
@@ -43135,7 +43135,7 @@
       "recordId": "505:5e44c2cb2f1940864ee1",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:164175:164190:3103807107e6",
@@ -43144,7 +43144,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "cloud-licking",
-      "translation": "",
+      "translation": "直入云霄的",
       "start": 164175,
       "end": 164190,
       "line": 1,
@@ -43155,7 +43155,7 @@
       "recordId": "505:09af7eae1155744d6135",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:164201:164218:7ed1054012e2",
@@ -43164,7 +43164,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "solar-eclipsing",
-      "translation": "",
+      "translation": "遮天蔽日的",
       "start": 164201,
       "end": 164218,
       "line": 1,
@@ -43175,7 +43175,7 @@
       "recordId": "505:a6739274c0a94275d4e9",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:164229:164247:08a7722f4f38",
@@ -43184,7 +43184,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "planet-engulfing",
-      "translation": "",
+      "translation": "吞没行星的",
       "start": 164229,
       "end": 164247,
       "line": 1,
@@ -43195,7 +43195,7 @@
       "recordId": "505:3839b9720e98be280468",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:164248:164267:bf7915601b62",
@@ -43204,7 +43204,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "galaxy-swallowing",
-      "translation": "",
+      "translation": "吞噬星系的",
       "start": 164248,
       "end": 164267,
       "line": 1,
@@ -43215,7 +43215,7 @@
       "recordId": "505:455f03eec2197249f0d1",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:164275:164286:aca49a59f181",
@@ -43364,7 +43364,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "well-defined",
-      "translation": "",
+      "translation": "线条分明的",
       "start": 164553,
       "end": 164567,
       "line": 1,
@@ -43375,7 +43375,7 @@
       "recordId": "505:02268cca613e1d4616ee",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:164568:164580:e62fbd9fd08a",
@@ -43524,7 +43524,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "average",
-      "translation": "",
+      "translation": "匀称的",
       "start": 164765,
       "end": 164774,
       "line": 1,
@@ -43535,7 +43535,7 @@
       "recordId": "505:fed82414e329535333f8",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:164778:164784:eb74f2cb1a9d",
@@ -43684,7 +43684,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "chest",
-      "translation": "",
+      "translation": "胸膛",
       "start": 164968,
       "end": 164975,
       "line": 1,
@@ -43695,7 +43695,7 @@
       "recordId": "505:5093dd50ebc2b52358e2",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:165073:165091:c84eb80b9e5c",
@@ -44424,7 +44424,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "mammary",
-      "translation": "乳腺",
+      "translation": "双峰",
       "start": 166090,
       "end": 166099,
       "line": 1,
@@ -44444,7 +44444,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "melon",
-      "translation": "甜瓜",
+      "translation": "酥胸",
       "start": 166108,
       "end": 166115,
       "line": 1,
@@ -44464,7 +44464,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "mound",
-      "translation": "土堆",
+      "translation": "胸脯",
       "start": 166124,
       "end": 166131,
       "line": 1,
@@ -47264,7 +47264,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "full",
-      "translation": "",
+      "translation": "饱满的",
       "start": 171010,
       "end": 171016,
       "line": 1,
@@ -47275,7 +47275,7 @@
       "recordId": "505:849de8ad5dab87218c6d",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:171017:171026:3bb1caf84145",
@@ -47364,7 +47364,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "puffy",
-      "translation": "膨胀的；肿胀的",
+      "translation": "饱满微肿的",
       "start": 171099,
       "end": 171106,
       "line": 1,
@@ -47864,7 +47864,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "puffy",
-      "translation": "膨胀的；肿胀的",
+      "translation": "饱满微肿的",
       "start": 171682,
       "end": 171689,
       "line": 1,
@@ -48584,7 +48584,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "pierced",
-      "translation": "",
+      "translation": "穿环的",
       "start": 172824,
       "end": 172833,
       "line": 1,
@@ -48595,7 +48595,7 @@
       "recordId": "505:5d4a73e4d1dedcb84d0f",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:172891:172895:d3bc9a378daa",
@@ -49484,7 +49484,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "bud",
-      "translation": "芽",
+      "translation": "乳尖",
       "start": 173906,
       "end": 173911,
       "line": 1,
@@ -52504,7 +52504,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "large",
-      "translation": "",
+      "translation": "硕大的",
       "start": 181273,
       "end": 181280,
       "line": 1,
@@ -52515,7 +52515,7 @@
       "recordId": "505:d24dc58b0ce46d220944",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:181306:181322:0852928c6887",
@@ -52804,7 +52804,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "cute",
-      "translation": "",
+      "translation": "小巧的",
       "start": 181873,
       "end": 181879,
       "line": 1,
@@ -52815,7 +52815,7 @@
       "recordId": "505:b8d9fc65836f5591926c",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:181880:181901:09e366e33f78",
@@ -52964,7 +52964,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "full",
-      "translation": "",
+      "translation": "饱满的",
       "start": 182134,
       "end": 182140,
       "line": 1,
@@ -52975,7 +52975,7 @@
       "recordId": "505:857dfea78155aedc4cb9",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:182141:182148:7e85183c21f8",
@@ -53224,7 +53224,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "ball",
-      "translation": "",
+      "translation": "睾丸",
       "start": 182397,
       "end": 182403,
       "line": 1,
@@ -53235,7 +53235,7 @@
       "recordId": "505:1e42b3031bcd0a11d3e4",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:182420:182430:05e649048fba",
@@ -53244,7 +53244,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "testicle",
-      "translation": "",
+      "translation": "睾丸",
       "start": 182420,
       "end": 182430,
       "line": 1,
@@ -53255,7 +53255,7 @@
       "recordId": "505:2cfc06c37aab99d546fa",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:182443:182450:2e6f9b0d5885",
@@ -53264,7 +53264,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "teste",
-      "translation": "",
+      "translation": "蛋蛋",
       "start": 182443,
       "end": 182450,
       "line": 1,
@@ -53275,7 +53275,7 @@
       "recordId": "505:05bc663d9465ffc02ebb",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:182463:182470:17076eda1dcc",
@@ -53284,7 +53284,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "gonad",
-      "translation": "",
+      "translation": "睾丸",
       "start": 182463,
       "end": 182470,
       "line": 1,
@@ -53295,7 +53295,7 @@
       "recordId": "505:3edc235809d1c4f41e6e",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:182483:182488:85ae1763938d",
@@ -53304,7 +53304,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "nut",
-      "translation": "",
+      "translation": "蛋蛋",
       "start": 182483,
       "end": 182488,
       "line": 1,
@@ -53315,7 +53315,7 @@
       "recordId": "505:92e55b45292a9e51e0f7",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:182513:182516:a0f1490a20d0",
@@ -53664,7 +53664,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "full ",
-      "translation": "",
+      "translation": "鼓胀的",
       "start": 183475,
       "end": 183482,
       "line": 1,
@@ -53675,7 +53675,7 @@
       "recordId": "505:368721d67472c902f5d7",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:183489:183500:b38fec50e2f9",
@@ -75664,7 +75664,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "equine ",
-      "translation": "",
+      "translation": "马类",
       "start": 211951,
       "end": 211960,
       "line": 1,
@@ -75675,7 +75675,7 @@
       "recordId": "505:951a3468a364de632474",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:211993:212002:c393b0ba10c9",
@@ -75684,7 +75684,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "canine ",
-      "translation": "",
+      "translation": "犬类",
       "start": 211993,
       "end": 212002,
       "line": 1,
@@ -75695,7 +75695,7 @@
       "recordId": "505:5a9a4221ec9d97690d4a",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:212036:212046:6a45e5ffe153",
@@ -75704,7 +75704,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "vulpine ",
-      "translation": "",
+      "translation": "狐类",
       "start": 212036,
       "end": 212046,
       "line": 1,
@@ -75715,7 +75715,7 @@
       "recordId": "505:5c7ada668003faaad1b8",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:212079:212088:123c36fbf852",
@@ -75724,7 +75724,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "feline ",
-      "translation": "",
+      "translation": "猫类",
       "start": 212079,
       "end": 212088,
       "line": 1,
@@ -75735,7 +75735,7 @@
       "recordId": "505:1288b2f7b34bf5334194",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:212120:212128:0b2a857ebfee",
@@ -75764,7 +75764,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "bee ",
-      "translation": "",
+      "translation": "蜂类",
       "start": 212158,
       "end": 212164,
       "line": 1,
@@ -75775,7 +75775,7 @@
       "recordId": "505:e5801328e8a684516284",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:212196:212204:6d9fb14b6c51",
@@ -75784,7 +75784,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "human ",
-      "translation": "",
+      "translation": "人类",
       "start": 212196,
       "end": 212204,
       "line": 1,
@@ -75795,7 +75795,7 @@
       "recordId": "505:b86e0404e2148598f801",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:212236:212244:ab45c65cf159",
@@ -75804,7 +75804,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "shark ",
-      "translation": "",
+      "translation": "鲨类",
       "start": 212236,
       "end": 212244,
       "line": 1,
@@ -75815,7 +75815,7 @@
       "recordId": "505:54acb0fcbf1b56a71b27",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:212276:212284:cc7429e81e20",
@@ -75824,7 +75824,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "swine ",
-      "translation": "",
+      "translation": "猪类",
       "start": 212276,
       "end": 212284,
       "line": 1,
@@ -75835,7 +75835,7 @@
       "recordId": "505:40b64bae26166d030a7b",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:212288:212298:14d9222566ec",
@@ -75864,7 +75864,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "vagina",
-      "translation": "",
+      "translation": "阴道",
       "start": 212306,
       "end": 212314,
       "line": 1,
@@ -75875,7 +75875,7 @@
       "recordId": "505:11253d5fe5f2cc12052c",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:212315:212322:35ed5406781e",
@@ -75884,7 +75884,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "pussy",
-      "translation": "",
+      "translation": "小穴",
       "start": 212315,
       "end": 212322,
       "line": 1,
@@ -75895,7 +75895,7 @@
       "recordId": "505:75e97bfd3a4ed0b4d204",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:212347:212353:8c4947e96c7c",
@@ -75904,7 +75904,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "cunt",
-      "translation": "",
+      "translation": "肉穴",
       "start": 212347,
       "end": 212353,
       "line": 1,
@@ -75915,7 +75915,7 @@
       "recordId": "505:e06595ff0c33f42fd47a",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:212379:212385:a4632becd715",
@@ -75924,7 +75924,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "slit",
-      "translation": "切口",
+      "translation": "蜜缝",
       "start": 212379,
       "end": 212385,
       "line": 1,
@@ -75944,7 +75944,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "gash",
-      "translation": "深深的伤口",
+      "translation": "深邃肉缝",
       "start": 212413,
       "end": 212419,
       "line": 1,
@@ -76004,7 +76004,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "googina",
-      "translation": "",
+      "translation": "黏液小穴",
       "start": 212619,
       "end": 212628,
       "line": 1,
@@ -76015,7 +76015,7 @@
       "recordId": "505:70acf29b82209e19f541",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:212629:212640:a927aea44e1f",
@@ -76544,7 +76544,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "mare-pussy",
-      "translation": "",
+      "translation": "母马蜜穴",
       "start": 213050,
       "end": 213062,
       "line": 1,
@@ -76555,7 +76555,7 @@
       "recordId": "505:6f777873dc3ec43d8921",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:213063:213077:8b2036aff3c5",
@@ -76584,7 +76584,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "mare-pussy",
-      "translation": "",
+      "translation": "母马蜜穴",
       "start": 213078,
       "end": 213090,
       "line": 1,
@@ -76595,7 +76595,7 @@
       "recordId": "505:97fa145905cdea3a9dee",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:213091:213102:21d315020d02",
@@ -76644,7 +76644,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "horse-gina",
-      "translation": "",
+      "translation": "马类小穴",
       "start": 213116,
       "end": 213128,
       "line": 1,
@@ -76655,7 +76655,7 @@
       "recordId": "505:a14c979d75ff4bdde6b5",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:213129:213141:3900cda8c301",
@@ -76684,7 +76684,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "mare-twat",
-      "translation": "",
+      "translation": "母马肉穴",
       "start": 213142,
       "end": 213153,
       "line": 1,
@@ -76695,7 +76695,7 @@
       "recordId": "505:2f7beb00c8d240ac9d8e",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:213154:213166:b3d11862ae88",
@@ -76704,7 +76704,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "mare-pussy",
-      "translation": "",
+      "translation": "母马蜜穴",
       "start": 213154,
       "end": 213166,
       "line": 1,
@@ -76715,7 +76715,7 @@
       "recordId": "505:7c72da527f203736ac7c",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:213167:213181:8b2036aff3c5",
@@ -76744,7 +76744,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "cunt",
-      "translation": "",
+      "translation": "肉穴",
       "start": 213182,
       "end": 213188,
       "line": 1,
@@ -76755,7 +76755,7 @@
       "recordId": "505:77aef867b872d96b3a9e",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:213189:213195:85ba6c834086",
@@ -76764,7 +76764,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "gash",
-      "translation": "深深的伤口",
+      "translation": "深邃肉缝",
       "start": 213189,
       "end": 213195,
       "line": 1,
@@ -77244,7 +77244,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "cunt",
-      "translation": "",
+      "translation": "肉穴",
       "start": 213616,
       "end": 213622,
       "line": 1,
@@ -77255,7 +77255,7 @@
       "recordId": "505:edcf28575ec8b9a89d78",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:213623:213629:a4632becd715",
@@ -77264,7 +77264,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "slit",
-      "translation": "切口",
+      "translation": "蜜缝",
       "start": 213623,
       "end": 213629,
       "line": 1,
@@ -77744,7 +77744,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "cunt",
-      "translation": "",
+      "translation": "肉穴",
       "start": 214034,
       "end": 214040,
       "line": 1,
@@ -77755,7 +77755,7 @@
       "recordId": "505:2f00f22c10d714206134",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:214041:214047:a4632becd715",
@@ -77764,7 +77764,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "slit",
-      "translation": "切口",
+      "translation": "蜜缝",
       "start": 214041,
       "end": 214047,
       "line": 1,
@@ -78884,7 +78884,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "pussy",
-      "translation": "",
+      "translation": "小穴",
       "start": 215028,
       "end": 215035,
       "line": 1,
@@ -78895,7 +78895,7 @@
       "recordId": "505:2c5f6f21010f065bdc60",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:215036:215047:514e1238d83c",
@@ -79024,7 +79024,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "pussy",
-      "translation": "",
+      "translation": "小穴",
       "start": 215107,
       "end": 215114,
       "line": 1,
@@ -79035,7 +79035,7 @@
       "recordId": "505:24a7f9f2aa368fe5c0fe",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:215115:215125:a938feffcbc1",
@@ -79084,7 +79084,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "slit",
-      "translation": "切口",
+      "translation": "蜜缝",
       "start": 215138,
       "end": 215144,
       "line": 1,
@@ -79404,7 +79404,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "pussy",
-      "translation": "",
+      "translation": "小穴",
       "start": 215445,
       "end": 215452,
       "line": 1,
@@ -79415,7 +79415,7 @@
       "recordId": "505:189d2907ebd10d8b628d",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:215453:215460:35ed5406781e",
@@ -79424,7 +79424,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "pussy",
-      "translation": "",
+      "translation": "小穴",
       "start": 215453,
       "end": 215460,
       "line": 1,
@@ -79435,7 +79435,7 @@
       "recordId": "505:d3d4542ec5a7002dbe7d",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:215461:215467:a4632becd715",
@@ -79444,7 +79444,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "slit",
-      "translation": "切口",
+      "translation": "蜜缝",
       "start": 215461,
       "end": 215467,
       "line": 1,
@@ -79464,7 +79464,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "slit",
-      "translation": "切口",
+      "translation": "蜜缝",
       "start": 215468,
       "end": 215474,
       "line": 1,
@@ -79864,7 +79864,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "pussy",
-      "translation": "",
+      "translation": "小穴",
       "start": 215828,
       "end": 215835,
       "line": 1,
@@ -79875,7 +79875,7 @@
       "recordId": "505:dbbce52eec8ca8297e3f",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:215836:215843:35ed5406781e",
@@ -79884,7 +79884,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "pussy",
-      "translation": "",
+      "translation": "小穴",
       "start": 215836,
       "end": 215843,
       "line": 1,
@@ -79895,7 +79895,7 @@
       "recordId": "505:c7b7cbf17e3eaa68fedf",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:215862:215879:0fe176788d2f",
@@ -80724,7 +80724,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "vagina",
-      "translation": "",
+      "translation": "阴道",
       "start": 216667,
       "end": 216675,
       "line": 1,
@@ -80735,7 +80735,7 @@
       "recordId": "505:ed00b82d521e2c16c799",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:216676:216683:35ed5406781e",
@@ -80744,7 +80744,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "pussy",
-      "translation": "",
+      "translation": "小穴",
       "start": 216676,
       "end": 216683,
       "line": 1,
@@ -80755,7 +80755,7 @@
       "recordId": "505:c65c469711c53ee1e799",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:216684:216691:35ed5406781e",
@@ -80764,7 +80764,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "pussy",
-      "translation": "",
+      "translation": "小穴",
       "start": 216684,
       "end": 216691,
       "line": 1,
@@ -80775,7 +80775,7 @@
       "recordId": "505:7f8ff97a0ced3a5c6eba",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:216692:216699:35ed5406781e",
@@ -80784,7 +80784,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "pussy",
-      "translation": "",
+      "translation": "小穴",
       "start": 216692,
       "end": 216699,
       "line": 1,
@@ -80795,7 +80795,7 @@
       "recordId": "505:81b5f06599ae610d7f51",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:216700:216707:35ed5406781e",
@@ -80804,7 +80804,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "pussy",
-      "translation": "",
+      "translation": "小穴",
       "start": 216700,
       "end": 216707,
       "line": 1,
@@ -80815,7 +80815,7 @@
       "recordId": "505:7b18493c0866952cac9e",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:216708:216715:35ed5406781e",
@@ -80824,7 +80824,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "pussy",
-      "translation": "",
+      "translation": "小穴",
       "start": 216708,
       "end": 216715,
       "line": 1,
@@ -80835,7 +80835,7 @@
       "recordId": "505:d8f66ba5719b9f2591ed",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:216716:216723:35ed5406781e",
@@ -80844,7 +80844,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "pussy",
-      "translation": "",
+      "translation": "小穴",
       "start": 216716,
       "end": 216723,
       "line": 1,
@@ -80855,7 +80855,7 @@
       "recordId": "505:0f7f7bc7574a47c14246",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:216724:216730:8c4947e96c7c",
@@ -80864,7 +80864,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "cunt",
-      "translation": "",
+      "translation": "肉穴",
       "start": 216724,
       "end": 216730,
       "line": 1,
@@ -80875,7 +80875,7 @@
       "recordId": "505:016a239e8d5596d16920",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:216731:216737:8c4947e96c7c",
@@ -80884,7 +80884,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "cunt",
-      "translation": "",
+      "translation": "肉穴",
       "start": 216731,
       "end": 216737,
       "line": 1,
@@ -80895,7 +80895,7 @@
       "recordId": "505:0bab6d7b2670c91fe7dc",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:216738:216744:8c4947e96c7c",
@@ -80904,7 +80904,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "cunt",
-      "translation": "",
+      "translation": "肉穴",
       "start": 216738,
       "end": 216744,
       "line": 1,
@@ -80915,7 +80915,7 @@
       "recordId": "505:a19ab677a86d8cc47608",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:216745:216751:8c4947e96c7c",
@@ -80924,7 +80924,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "cunt",
-      "translation": "",
+      "translation": "肉穴",
       "start": 216745,
       "end": 216751,
       "line": 1,
@@ -80935,7 +80935,7 @@
       "recordId": "505:8ba9b8d7ab15b2bfc686",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:216752:216758:a4632becd715",
@@ -80944,7 +80944,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "slit",
-      "translation": "切口",
+      "translation": "蜜缝",
       "start": 216752,
       "end": 216758,
       "line": 1,
@@ -80964,7 +80964,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "slit",
-      "translation": "切口",
+      "translation": "蜜缝",
       "start": 216759,
       "end": 216765,
       "line": 1,
@@ -81004,7 +81004,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "gash",
-      "translation": "深深的伤口",
+      "translation": "深邃肉缝",
       "start": 216773,
       "end": 216779,
       "line": 1,
@@ -81084,7 +81084,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "vagina",
-      "translation": "",
+      "translation": "阴道",
       "start": 216830,
       "end": 216838,
       "line": 1,
@@ -81095,7 +81095,7 @@
       "recordId": "505:ba13402eb23eef3e13bf",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:216839:216846:35ed5406781e",
@@ -81104,7 +81104,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "pussy",
-      "translation": "",
+      "translation": "小穴",
       "start": 216839,
       "end": 216846,
       "line": 1,
@@ -81115,7 +81115,7 @@
       "recordId": "505:f926716a7fe0b4c171d1",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:216847:216854:35ed5406781e",
@@ -81124,7 +81124,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "pussy",
-      "translation": "",
+      "translation": "小穴",
       "start": 216847,
       "end": 216854,
       "line": 1,
@@ -81135,7 +81135,7 @@
       "recordId": "505:da86e64ecaae6d8ac55a",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:216855:216862:35ed5406781e",
@@ -81144,7 +81144,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "pussy",
-      "translation": "",
+      "translation": "小穴",
       "start": 216855,
       "end": 216862,
       "line": 1,
@@ -81155,7 +81155,7 @@
       "recordId": "505:78823c71704f00ebf3e3",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:216863:216870:35ed5406781e",
@@ -81164,7 +81164,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "pussy",
-      "translation": "",
+      "translation": "小穴",
       "start": 216863,
       "end": 216870,
       "line": 1,
@@ -81175,7 +81175,7 @@
       "recordId": "505:3a272f58bd259e143065",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:216871:216878:35ed5406781e",
@@ -81184,7 +81184,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "pussy",
-      "translation": "",
+      "translation": "小穴",
       "start": 216871,
       "end": 216878,
       "line": 1,
@@ -81195,7 +81195,7 @@
       "recordId": "505:99fb06d9ac0b79ad6013",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:216879:216886:35ed5406781e",
@@ -81204,7 +81204,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "pussy",
-      "translation": "",
+      "translation": "小穴",
       "start": 216879,
       "end": 216886,
       "line": 1,
@@ -81215,7 +81215,7 @@
       "recordId": "505:59ed23696f586a474f32",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:216887:216893:8c4947e96c7c",
@@ -81224,7 +81224,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "cunt",
-      "translation": "",
+      "translation": "肉穴",
       "start": 216887,
       "end": 216893,
       "line": 1,
@@ -81235,7 +81235,7 @@
       "recordId": "505:9df6ab01cd77586bc87b",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:216894:216900:8c4947e96c7c",
@@ -81244,7 +81244,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "cunt",
-      "translation": "",
+      "translation": "肉穴",
       "start": 216894,
       "end": 216900,
       "line": 1,
@@ -81255,7 +81255,7 @@
       "recordId": "505:884f8633b1c87e9ae138",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:216901:216907:8c4947e96c7c",
@@ -81264,7 +81264,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "cunt",
-      "translation": "",
+      "translation": "肉穴",
       "start": 216901,
       "end": 216907,
       "line": 1,
@@ -81275,7 +81275,7 @@
       "recordId": "505:06e1b39cc407aa40a3b5",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:216908:216914:8c4947e96c7c",
@@ -81284,7 +81284,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "cunt",
-      "translation": "",
+      "translation": "肉穴",
       "start": 216908,
       "end": 216914,
       "line": 1,
@@ -81295,7 +81295,7 @@
       "recordId": "505:96fbf9d9774e7c675182",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:216915:216921:a4632becd715",
@@ -81304,7 +81304,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "slit",
-      "translation": "切口",
+      "translation": "蜜缝",
       "start": 216915,
       "end": 216921,
       "line": 1,
@@ -81324,7 +81324,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "slit",
-      "translation": "切口",
+      "translation": "蜜缝",
       "start": 216922,
       "end": 216928,
       "line": 1,
@@ -81364,7 +81364,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "gash",
-      "translation": "深深的伤口",
+      "translation": "深邃肉缝",
       "start": 216936,
       "end": 216942,
       "line": 1,
@@ -82464,7 +82464,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "fair ",
-      "translation": "白皙的",
+      "translation": "匀称的",
       "start": 218520,
       "end": 218527,
       "line": 1,
@@ -82504,7 +82504,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "fair ",
-      "translation": "白皙的",
+      "translation": "匀称的",
       "start": 218572,
       "end": 218579,
       "line": 1,
@@ -82604,7 +82604,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "soft, squeezable ",
-      "translation": "柔软、可挤压的",
+      "translation": "柔软富有弹性的",
       "start": 218689,
       "end": 218708,
       "line": 1,
@@ -82744,7 +82744,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "full ",
-      "translation": "",
+      "translation": "饱满的",
       "start": 218948,
       "end": 218955,
       "line": 1,
@@ -82755,7 +82755,7 @@
       "recordId": "505:43631819c354f9a6c215",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:218964:218975:a4152de40141",
@@ -82824,7 +82824,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "full ",
-      "translation": "",
+      "translation": "饱满的",
       "start": 219078,
       "end": 219085,
       "line": 1,
@@ -82835,7 +82835,7 @@
       "recordId": "505:9411e513203a69709de2",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:219094:219104:13baa6a799cc",
@@ -82864,7 +82864,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "hand-filling ",
-      "translation": "",
+      "translation": "一手难握的",
       "start": 219113,
       "end": 219128,
       "line": 1,
@@ -82875,7 +82875,7 @@
       "recordId": "505:23126951900e0bf07fc7",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:219159:219192:29ac8f313d9e",
@@ -83004,7 +83004,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "full ",
-      "translation": "",
+      "translation": "饱满的",
       "start": 219334,
       "end": 219341,
       "line": 1,
@@ -83015,7 +83015,7 @@
       "recordId": "505:5c9d4f00d09b1de615bf",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:219350:219366:adaba15ba683",
@@ -83204,7 +83204,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "large ",
-      "translation": "",
+      "translation": "丰硕的",
       "start": 219625,
       "end": 219633,
       "line": 1,
@@ -83215,7 +83215,7 @@
       "recordId": "505:9057756b599fbdc3a8c2",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:219642:219656:143a4a03d4e5",
@@ -83244,7 +83244,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "squeezable ",
-      "translation": "可挤压的",
+      "translation": "富有弹性的",
       "start": 219685,
       "end": 219698,
       "line": 1,
@@ -83264,7 +83264,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "large ",
-      "translation": "",
+      "translation": "丰硕的",
       "start": 219707,
       "end": 219715,
       "line": 1,
@@ -83275,7 +83275,7 @@
       "recordId": "505:abbef5cdf1137b665776",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:219724:219738:d80958b97d40",
@@ -83424,7 +83424,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "squeezable ",
-      "translation": "可挤压的",
+      "translation": "富有弹性的",
       "start": 219904,
       "end": 219917,
       "line": 1,
@@ -85384,7 +85384,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "cheeks",
-      "translation": "",
+      "translation": "臀瓣",
       "start": 222746,
       "end": 222754,
       "line": 1,
@@ -85395,7 +85395,7 @@
       "recordId": "505:33f53440cfe616c775e2",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:222773:222779:a7a9e7e59519",
@@ -85444,7 +85444,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "cheek",
-      "translation": "",
+      "translation": "臀瓣",
       "start": 222788,
       "end": 222795,
       "line": 1,
@@ -85455,7 +85455,7 @@
       "recordId": "505:650994d67d179eda4989",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:222801:222807:a7a9e7e59519",
@@ -85724,7 +85724,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "virgin",
-      "translation": "",
+      "translation": "处子般的",
       "start": 223205,
       "end": 223213,
       "line": 1,
@@ -85735,7 +85735,7 @@
       "recordId": "505:f25cdeb98d9918bc3811",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:223214:223225:e6ab8ef46c54",
@@ -85744,7 +85744,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "unspoiled",
-      "translation": "",
+      "translation": "未经开发的",
       "start": 223214,
       "end": 223225,
       "line": 1,
@@ -85755,7 +85755,7 @@
       "recordId": "505:bc6212f1d1efd834529e",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:223226:223237:4f24d75496e5",
@@ -85764,7 +85764,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "unclaimed",
-      "translation": "",
+      "translation": "完好无损的",
       "start": 223226,
       "end": 223237,
       "line": 1,
@@ -85775,7 +85775,7 @@
       "recordId": "505:d13960a317afe5c25b1e",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:223283:223290:98b9f3569789",
@@ -86284,7 +86284,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "puffy",
-      "translation": "膨胀的；肿胀的",
+      "translation": "饱满微肿的",
       "start": 224200,
       "end": 224207,
       "line": 1,
@@ -86344,7 +86344,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "crinkly",
-      "translation": "有褶皱的；起皱的",
+      "translation": "带着细腻褶皱的",
       "start": 224222,
       "end": 224231,
       "line": 1,
@@ -86384,7 +86384,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "spongy",
-      "translation": "海绵状的；松软的",
+      "translation": "柔软松软的",
       "start": 224239,
       "end": 224247,
       "line": 1,
@@ -86404,7 +86404,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "puffy",
-      "translation": "膨胀的；肿胀的",
+      "translation": "饱满微肿的",
       "start": 224269,
       "end": 224276,
       "line": 1,
@@ -86464,7 +86464,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "crinkly",
-      "translation": "有褶皱的；起皱的",
+      "translation": "带着细腻褶皱的",
       "start": 224291,
       "end": 224300,
       "line": 1,
@@ -86504,7 +86504,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "spongy",
-      "translation": "海绵状的；松软的",
+      "translation": "柔软松软的",
       "start": 224308,
       "end": 224316,
       "line": 1,
@@ -86904,7 +86904,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "sphincter",
-      "translation": "",
+      "translation": "括约肌",
       "start": 224694,
       "end": 224705,
       "line": 1,
@@ -86915,7 +86915,7 @@
       "recordId": "505:e0efa15933f2cdf1be25",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:224715:224725:21bf21f8a9ae",
@@ -86924,7 +86924,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "backdoor",
-      "translation": "",
+      "translation": "后庭",
       "start": 224715,
       "end": 224725,
       "line": 1,
@@ -86935,7 +86935,7 @@
       "recordId": "505:79891954fabed9fba043",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:224745:224755:bff98a680769",
@@ -86944,7 +86944,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "tailhole",
-      "translation": "",
+      "translation": "尾下后穴",
       "start": 224745,
       "end": 224755,
       "line": 1,
@@ -86955,7 +86955,7 @@
       "recordId": "505:d62bcb0bcd61c5ea7e24",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:224759:224769:79fbc1e56b53",
@@ -86984,7 +86984,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "donut",
-      "translation": "",
+      "translation": "肉环",
       "start": 224773,
       "end": 224780,
       "line": 1,
@@ -86995,7 +86995,7 @@
       "recordId": "505:7ea86c274410ba0e653d",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:224830:224841:7c257c6a8cd5",
@@ -117964,7 +117964,7 @@
       "category": "possible_text",
       "shouldTranslate": true,
       "original": "[pc.mf|barbarian|amazonian]",
-      "translation": "[pc.mf|野蛮人|亚马逊般]",
+      "translation": "[pc.mf|野蛮人般魁梧|亚马逊战士般健美]",
       "start": 396597,
       "end": 396626,
       "line": 1,
@@ -117984,7 +117984,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "well-built",
-      "translation": "",
+      "translation": "体格健壮",
       "start": 396695,
       "end": 396707,
       "line": 1,
@@ -117995,7 +117995,7 @@
       "recordId": "505:653b0ae4935f3d0edf57",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:396776:396785:93a8018f99fa",
@@ -118004,7 +118004,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "average",
-      "translation": "",
+      "translation": "匀称",
       "start": 396776,
       "end": 396785,
       "line": 1,
@@ -118015,7 +118015,7 @@
       "recordId": "505:c06beb6705c9d9157c97",
       "introducedVersion": "0.9.20",
       "lastSeenVersion": "0.9.20",
-      "updateStatus": "untranslated"
+      "updateStatus": "translated_0.9.20"
     },
     {
       "id": "505.803ebb8943f5d4e7d3b6.js:396854:396861:8fb4cd183e25",
@@ -118044,7 +118044,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "plush",
-      "translation": "豪华的",
+      "translation": "丰腴",
       "start": 396930,
       "end": 396937,
       "line": 1,
@@ -118144,7 +118144,7 @@
       "category": "unknown",
       "shouldTranslate": false,
       "original": "thin",
-      "translation": "薄",
+      "translation": "消瘦",
       "start": 397318,
       "end": 397324,
       "line": 1,
