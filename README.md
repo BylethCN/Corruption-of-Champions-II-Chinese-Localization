@@ -14,7 +14,7 @@
 
 > 本项目为非官方中文本地化项目。
 >
-> 汉化为AI润色。汉化对应游戏版本为0.9.16
+> 本分支基于 [SeaP1/Corruption-of-Champions-II-Chinese-Localization](https://github.com/SeaP1/Corruption-of-Champions-II-Chinese-Localization)（0.9.16）继续维护，当前汉化对应游戏版本为 **0.9.20**（已完成全文本增量汉化与全量精校）。
 >
 > 与原作者及官方团队无直接关系。
 >
@@ -49,11 +49,11 @@
 
 游戏完全免费游玩，**严禁**将中文本地化版本**用作商业盈利用途**或**公开大肆传播**，对于商业盈利或公开传播导致的可能法律后果完全由使用者自行承担，与汉化成员无关。
 
-如在游玩过程中遇到任何问题，或对汉化文本有建议，请[发布 issue(议题)](https://github.com/SeaP1/Corruption-of-Champions-II-Chinese-Localization/issues) 反馈，反馈时请附上出现问题时的**截图 + 游戏存档文件 / 游戏存档代码**，在其它平台反馈问题可能得不到回应。请不要删除自己的议题, 方便后来人查阅相关问题。请注意，本仓库仅解决由于游戏汉化版本导致的问题，如果问题在英文版能复现，请去游戏官方 [Discord(待填)]() 反映。
+如在游玩过程中遇到任何问题，或对汉化文本有建议，请[发布 issue(议题)](https://github.com/BylethCN/Corruption-of-Champions-II-Chinese-Localization/issues) 反馈，反馈时请附上出现问题时的**截图 + 游戏存档文件 / 游戏存档代码**，在其它平台反馈问题可能得不到回应。请不要删除自己的议题, 方便后来人查阅相关问题。请注意，本仓库仅解决由于游戏汉化版本导致的问题，如果问题在英文版能复现，请去游戏官方 [Discord(待填)]() 反映（上游原项目为 [SeaP1 仓库](https://github.com/SeaP1/Corruption-of-Champions-II-Chinese-Localization)）。
 
 ### 关于汉化发布下载
 
-可以在仓库右侧/底部的 [releases(发行版)](https://github.com/SeaP1/Corruption-of-Champions-II-Chinese-Localization/releases/)页面下载。
+可以在仓库右侧/底部的 [releases(发行版)](https://github.com/BylethCN/Corruption-of-Champions-II-Chinese-Localization/releases/)页面下载（或直接拉取本仓库中的 `translator` 与启动器 exe 覆盖至对应版本英文原版游戏目录）。
 
 ### 汉化修正方法
 
@@ -108,6 +108,7 @@ translate_each_file会调用ollama_translate_v2文件。通过修改ollama_trans
 刻风雫
 SeaP1
 feiyeyyy
+BylethCN（0.9.20 持续更新与全量精校维护）
 
 ### 免责声明
 
@@ -117,6 +118,7 @@ feiyeyyy
 ### 更新日志
 
 <details><summary>点击展开</summary>
+0.9.20（Fork 持续维护版）更新至 COC2 0.9.20：补齐 0.9.16 → 0.9.18 → 0.9.20 全部新增界面、系统、同伴与区域剧情文本；完成全游戏 22.4 万余条新旧文本 AI 精校、术语表统一与 7 万余处修正；全量 38/38 JS 语法及宏/HTML 结构校验通过；保留原存档数据库名“《冠军的堕落2》”无缝兼容旧汉化版存档。<br>
 0.9.0a 更新至0.9.14版，汉化新文本，润色部分文本<br>
 0.9.0a 更新至0.9.14版，汉化新文本，润色部分文本<br>
 0.8.5a 更新至0.9.12版，汉化新文本，润色部分文本<br>

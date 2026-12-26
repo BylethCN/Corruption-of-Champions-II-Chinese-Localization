@@ -1,92 +1,93 @@
 {
-  "generatedAt": "2026-11-08T01:47:55.581Z",
-  "totalApplied": 78059,
+  "generatedAt": "2026-12-26T02:18:37.637Z",
+  "version": "0.9.20",
+  "totalApplied": 81744,
   "totalSkipped": 0,
   "copiedOriginalJs": 7,
   "generatedTranslatedJs": 31,
   "totalJsOutput": 38,
   "files": [
     {
-      "jsonName": "103.1e62197152c63dda5dbe.js.json",
-      "outputPath": "D:\\Codex\\COC2 0.914\\translator\\translated_app\\103.1e62197152c63dda5dbe.js",
-      "applied": 500,
+      "jsonName": "103.36185bc846bbd3b67206.js.json",
+      "outputPath": "translator/translated_app/103.36185bc846bbd3b67206.js",
+      "applied": 524,
       "skipped": 0,
       "rebase": {
-        "total": 7820,
-        "matched": 7820,
+        "total": 7844,
+        "matched": 7844,
         "overlays": 0,
         "unmatched": 0,
-        "mode": "verified_new_offsets_no_relocation"
+        "mode": "verified_0.9.20_exact_offsets"
       }
     },
     {
-      "jsonName": "505.556864beb2407f9746a7.js.json",
-      "outputPath": "D:\\Codex\\COC2 0.914\\translator\\translated_app\\505.556864beb2407f9746a7.js",
-      "applied": 3594,
+      "jsonName": "505.803ebb8943f5d4e7d3b6.js.json",
+      "outputPath": "translator/translated_app/505.803ebb8943f5d4e7d3b6.js",
+      "applied": 3610,
       "skipped": 0,
       "rebase": {
-        "total": 7895,
-        "matched": 7895,
+        "total": 7906,
+        "matched": 7906,
         "overlays": 0,
         "unmatched": 0,
-        "mode": "verified_new_offsets_no_relocation"
+        "mode": "verified_0.9.20_exact_offsets"
       }
     },
     {
-      "jsonName": "673.bf1fda5f34cff5ab2c67.js.json",
-      "outputPath": "D:\\Codex\\COC2 0.914\\translator\\translated_app\\673.bf1fda5f34cff5ab2c67.js",
-      "applied": 11077,
+      "jsonName": "673.8ea7b0afa882e440f374.js.json",
+      "outputPath": "translator/translated_app/673.8ea7b0afa882e440f374.js",
+      "applied": 13411,
       "skipped": 0,
       "rebase": {
-        "total": 40754,
-        "matched": 40754,
+        "total": 41101,
+        "matched": 41101,
         "overlays": 0,
         "unmatched": 0,
-        "mode": "verified_new_offsets_no_relocation"
+        "mode": "verified_0.9.20_exact_offsets"
       }
     },
     {
-      "jsonName": "Content_CentaurVillage.8a08ce420f92df79587d.js.json",
-      "outputPath": "D:\\Codex\\COC2 0.914\\translator\\translated_app\\Content_CentaurVillage.8a08ce420f92df79587d.js",
-      "applied": 1129,
+      "jsonName": "Content_CentaurVillage.7a8fff566e2b520afd87.js.json",
+      "outputPath": "translator/translated_app/Content_CentaurVillage.7a8fff566e2b520afd87.js",
+      "applied": 1128,
       "skipped": 0,
       "rebase": {
         "total": 1972,
         "matched": 1972,
         "overlays": 0,
         "unmatched": 0,
-        "mode": "verified_new_offsets_no_relocation"
+        "mode": "verified_0.9.20_exact_offsets"
       }
     },
     {
-      "jsonName": "Content_Coastlands.0f894d7b3a3101bb1710.js.json",
-      "outputPath": "D:\\Codex\\COC2 0.914\\translator\\translated_app\\Content_Coastlands.0f894d7b3a3101bb1710.js",
-      "applied": 1089,
+      "jsonName": "Content_Coastlands.3ca898c3315d2ac882cf.js.json",
+      "outputPath": "translator/translated_app/Content_Coastlands.3ca898c3315d2ac882cf.js",
+      "applied": 1094,
       "skipped": 0,
       "rebase": {
         "total": 1907,
         "matched": 1907,
         "overlays": 0,
         "unmatched": 0,
-        "mode": "verified_new_offsets_no_relocation"
+        "mode": "verified_0.9.20_exact_offsets"
       }
     },
     {
-      "jsonName": "Content_Companions.921731664d38ff52f3ae.js.json",
-      "outputPath": "D:\\Codex\\COC2 0.914\\translator\\translated_app\\Content_Companions.921731664d38ff52f3ae.js",
-      "applied": 5889,
+      "jsonName": "Content_Companions.dc6defdbad948c538f8b.js.json",
+      "outputPath": "translator/translated_app/Content_Companions.dc6defdbad948c538f8b.js",
+      "applied": 5908,
       "skipped": 0,
       "rebase": {
-        "total": 10416,
-        "matched": 10416,
+        "total": 10420,
+        "matched": 10420,
         "overlays": 0,
         "unmatched": 0,
-        "mode": "verified_new_offsets_no_relocation"
+        "mode": "verified_0.9.20_exact_offsets"
       }
     },
     {
-      "jsonName": "Content_DragonLair.a22c870484febce6f9f2.js.json",
-      "outputPath": "D:\\Codex\\COC2 0.914\\translator\\translated_app\\Content_DragonLair.a22c870484febce6f9f2.js",
+      "jsonName": "Content_DragonLair.508a62f954a2c5064b99.js.json",
+      "outputPath": "translator/translated_app/Content_DragonLair.508a62f954a2c5064b99.js",
       "applied": 507,
       "skipped": 0,
       "rebase": {
@@ -94,12 +95,12 @@
         "matched": 927,
         "overlays": 0,
         "unmatched": 0,
-        "mode": "verified_new_offsets_no_relocation"
+        "mode": "verified_0.9.20_exact_offsets"
       }
     },
     {
-      "jsonName": "Content_DreamPalace.253f5f0c3a75d9035341.js.json",
-      "outputPath": "D:\\Codex\\COC2 0.914\\translator\\translated_app\\Content_DreamPalace.253f5f0c3a75d9035341.js",
+      "jsonName": "Content_DreamPalace.b8181d27bba54e22e59c.js.json",
+      "outputPath": "translator/translated_app/Content_DreamPalace.b8181d27bba54e22e59c.js",
       "applied": 187,
       "skipped": 0,
       "rebase": {
@@ -107,25 +108,25 @@
         "matched": 340,
         "overlays": 0,
         "unmatched": 0,
-        "mode": "verified_new_offsets_no_relocation"
+        "mode": "verified_0.9.20_exact_offsets"
       }
     },
     {
-      "jsonName": "Content_Dungeons.907b82acb01ccba6a348.js.json",
-      "outputPath": "D:\\Codex\\COC2 0.914\\translator\\translated_app\\Content_Dungeons.907b82acb01ccba6a348.js",
-      "applied": 4493,
+      "jsonName": "Content_Dungeons.afbea206bb37846dbd88.js.json",
+      "outputPath": "translator/translated_app/Content_Dungeons.afbea206bb37846dbd88.js",
+      "applied": 4569,
       "skipped": 0,
       "rebase": {
-        "total": 8241,
-        "matched": 8241,
+        "total": 8369,
+        "matched": 8369,
         "overlays": 0,
         "unmatched": 0,
-        "mode": "verified_new_offsets_no_relocation"
+        "mode": "verified_0.9.20_exact_offsets"
       }
     },
     {
       "jsonName": "Content_FireTemple.a0a212d5bb038aef23a1.js.json",
-      "outputPath": "D:\\Codex\\COC2 0.914\\translator\\translated_app\\Content_FireTemple.a0a212d5bb038aef23a1.js",
+      "outputPath": "translator/translated_app/Content_FireTemple.a0a212d5bb038aef23a1.js",
       "applied": 126,
       "skipped": 0,
       "rebase": {
@@ -133,12 +134,12 @@
         "matched": 230,
         "overlays": 0,
         "unmatched": 0,
-        "mode": "verified_new_offsets_no_relocation"
+        "mode": "verified_0.9.20_exact_offsets"
       }
     },
     {
       "jsonName": "Content_Followers.de64b10269e483e3defb.js.json",
-      "outputPath": "D:\\Codex\\COC2 0.914\\translator\\translated_app\\Content_Followers.de64b10269e483e3defb.js",
+      "outputPath": "translator/translated_app/Content_Followers.de64b10269e483e3defb.js",
       "applied": 100,
       "skipped": 0,
       "rebase": {
@@ -146,181 +147,181 @@
         "matched": 133,
         "overlays": 0,
         "unmatched": 0,
-        "mode": "verified_new_offsets_no_relocation"
+        "mode": "verified_0.9.20_exact_offsets"
       }
     },
     {
-      "jsonName": "Content_Foothills.ce2af184ad4ab98dc849.js.json",
-      "outputPath": "D:\\Codex\\COC2 0.914\\translator\\translated_app\\Content_Foothills.ce2af184ad4ab98dc849.js",
-      "applied": 1280,
+      "jsonName": "Content_Foothills.9241af89ae65812c5fc5.js.json",
+      "outputPath": "translator/translated_app/Content_Foothills.9241af89ae65812c5fc5.js",
+      "applied": 1287,
       "skipped": 0,
       "rebase": {
         "total": 2446,
         "matched": 2446,
         "overlays": 0,
         "unmatched": 0,
-        "mode": "verified_new_offsets_no_relocation"
+        "mode": "verified_0.9.20_exact_offsets"
       }
     },
     {
-      "jsonName": "Content_Forest.405c99ebffed4853bc79.js.json",
-      "outputPath": "D:\\Codex\\COC2 0.914\\translator\\translated_app\\Content_Forest.405c99ebffed4853bc79.js",
-      "applied": 2707,
+      "jsonName": "Content_Forest.77122aa867b8c22d9400.js.json",
+      "outputPath": "translator/translated_app/Content_Forest.77122aa867b8c22d9400.js",
+      "applied": 2780,
       "skipped": 0,
       "rebase": {
-        "total": 4878,
-        "matched": 4878,
+        "total": 4988,
+        "matched": 4988,
         "overlays": 0,
         "unmatched": 0,
-        "mode": "verified_new_offsets_no_relocation"
+        "mode": "verified_0.9.20_exact_offsets"
       }
     },
     {
-      "jsonName": "Content_Frostwood.8e5be052a863b4dffa06.js.json",
-      "outputPath": "D:\\Codex\\COC2 0.914\\translator\\translated_app\\Content_Frostwood.8e5be052a863b4dffa06.js",
-      "applied": 3459,
+      "jsonName": "Content_Frostwood.cc81e948c5648eb4c064.js.json",
+      "outputPath": "translator/translated_app/Content_Frostwood.cc81e948c5648eb4c064.js",
+      "applied": 3482,
       "skipped": 0,
       "rebase": {
-        "total": 6308,
-        "matched": 6308,
+        "total": 6348,
+        "matched": 6348,
         "overlays": 0,
         "unmatched": 0,
-        "mode": "verified_new_offsets_no_relocation"
+        "mode": "verified_0.9.20_exact_offsets"
       }
     },
     {
-      "jsonName": "Content_GlacialRift.113821e8db1249b3c981.js.json",
-      "outputPath": "D:\\Codex\\COC2 0.914\\translator\\translated_app\\Content_GlacialRift.113821e8db1249b3c981.js",
-      "applied": 829,
+      "jsonName": "Content_GlacialRift.466863f324a43157ea56.js.json",
+      "outputPath": "translator/translated_app/Content_GlacialRift.466863f324a43157ea56.js",
+      "applied": 834,
       "skipped": 0,
       "rebase": {
         "total": 1548,
         "matched": 1548,
         "overlays": 0,
         "unmatched": 0,
-        "mode": "verified_new_offsets_no_relocation"
+        "mode": "verified_0.9.20_exact_offsets"
       }
     },
     {
-      "jsonName": "Content_Hawkethorne.2b15bcfd275fb9db90ec.js.json",
-      "outputPath": "D:\\Codex\\COC2 0.914\\translator\\translated_app\\Content_Hawkethorne.2b15bcfd275fb9db90ec.js",
-      "applied": 6146,
+      "jsonName": "Content_Hawkethorne.7a4331af66a9776352e5.js.json",
+      "outputPath": "translator/translated_app/Content_Hawkethorne.7a4331af66a9776352e5.js",
+      "applied": 6484,
       "skipped": 0,
       "rebase": {
-        "total": 10823,
-        "matched": 10823,
+        "total": 11131,
+        "matched": 11131,
         "overlays": 0,
         "unmatched": 0,
-        "mode": "verified_new_offsets_no_relocation"
+        "mode": "verified_0.9.20_exact_offsets"
       }
     },
     {
-      "jsonName": "Content_HornetHive.d8d727fa342a416527f5.js.json",
-      "outputPath": "D:\\Codex\\COC2 0.914\\translator\\translated_app\\Content_HornetHive.d8d727fa342a416527f5.js",
-      "applied": 568,
+      "jsonName": "Content_HornetHive.c7f7786b5637f55c1512.js.json",
+      "outputPath": "translator/translated_app/Content_HornetHive.c7f7786b5637f55c1512.js",
+      "applied": 586,
       "skipped": 0,
       "rebase": {
-        "total": 1108,
-        "matched": 1108,
+        "total": 1155,
+        "matched": 1155,
         "overlays": 0,
         "unmatched": 0,
-        "mode": "verified_new_offsets_no_relocation"
+        "mode": "verified_0.9.20_exact_offsets"
       }
     },
     {
-      "jsonName": "Content_Khorminos.6cfcb2d16b4381c903e1.js.json",
-      "outputPath": "D:\\Codex\\COC2 0.914\\translator\\translated_app\\Content_Khorminos.6cfcb2d16b4381c903e1.js",
-      "applied": 6570,
+      "jsonName": "Content_Khorminos.08474f51efc5687a55a5.js.json",
+      "outputPath": "translator/translated_app/Content_Khorminos.08474f51efc5687a55a5.js",
+      "applied": 6700,
       "skipped": 0,
       "rebase": {
-        "total": 11387,
-        "matched": 11387,
+        "total": 11597,
+        "matched": 11597,
         "overlays": 0,
         "unmatched": 0,
-        "mode": "verified_new_offsets_no_relocation"
+        "mode": "verified_0.9.20_exact_offsets"
       }
     },
     {
-      "jsonName": "Content_KitsuneDen.106dd987b8664068fe27.js.json",
-      "outputPath": "D:\\Codex\\COC2 0.914\\translator\\translated_app\\Content_KitsuneDen.106dd987b8664068fe27.js",
-      "applied": 2912,
+      "jsonName": "Content_KitsuneDen.cd4a51017aad9ebec3fb.js.json",
+      "outputPath": "translator/translated_app/Content_KitsuneDen.cd4a51017aad9ebec3fb.js",
+      "applied": 2992,
       "skipped": 0,
       "rebase": {
-        "total": 5377,
-        "matched": 5377,
+        "total": 5485,
+        "matched": 5485,
         "overlays": 0,
         "unmatched": 0,
-        "mode": "verified_new_offsets_no_relocation"
+        "mode": "verified_0.9.20_exact_offsets"
       }
     },
     {
-      "jsonName": "Content_LightPalace.a8f6dd33b12cf63285f3.js.json",
-      "outputPath": "D:\\Codex\\COC2 0.914\\translator\\translated_app\\Content_LightPalace.a8f6dd33b12cf63285f3.js",
-      "applied": 1178,
+      "jsonName": "Content_LightPalace.a38857e92148f52fc715.js.json",
+      "outputPath": "translator/translated_app/Content_LightPalace.a38857e92148f52fc715.js",
+      "applied": 1193,
       "skipped": 0,
       "rebase": {
-        "total": 2021,
-        "matched": 2021,
+        "total": 2037,
+        "matched": 2037,
         "overlays": 0,
         "unmatched": 0,
-        "mode": "verified_new_offsets_no_relocation"
+        "mode": "verified_0.9.20_exact_offsets"
       }
     },
     {
-      "jsonName": "Content_MarefolkVillage.6c8fed74f82404571c6d.js.json",
-      "outputPath": "D:\\Codex\\COC2 0.914\\translator\\translated_app\\Content_MarefolkVillage.6c8fed74f82404571c6d.js",
-      "applied": 861,
+      "jsonName": "Content_MarefolkVillage.67bcec34f7f1bf0aa2ee.js.json",
+      "outputPath": "translator/translated_app/Content_MarefolkVillage.67bcec34f7f1bf0aa2ee.js",
+      "applied": 891,
       "skipped": 0,
       "rebase": {
         "total": 1695,
         "matched": 1695,
         "overlays": 0,
         "unmatched": 0,
-        "mode": "verified_new_offsets_no_relocation"
+        "mode": "verified_0.9.20_exact_offsets"
       }
     },
     {
-      "jsonName": "Content_Misc.4519604f0cc90b976efc.js.json",
-      "outputPath": "D:\\Codex\\COC2 0.914\\translator\\translated_app\\Content_Misc.4519604f0cc90b976efc.js",
-      "applied": 6660,
+      "jsonName": "Content_Misc.71c5653750bc4e3e7dd8.js.json",
+      "outputPath": "translator/translated_app/Content_Misc.71c5653750bc4e3e7dd8.js",
+      "applied": 6729,
       "skipped": 0,
       "rebase": {
-        "total": 12261,
-        "matched": 12261,
+        "total": 12296,
+        "matched": 12296,
         "overlays": 0,
         "unmatched": 0,
-        "mode": "verified_new_offsets_no_relocation"
+        "mode": "verified_0.9.20_exact_offsets"
       }
     },
     {
-      "jsonName": "Content_OrcVillage.c24d05dc37a075471768.js.json",
-      "outputPath": "D:\\Codex\\COC2 0.914\\translator\\translated_app\\Content_OrcVillage.c24d05dc37a075471768.js",
-      "applied": 1042,
+      "jsonName": "Content_OrcVillage.4a475e7efa27ca02b007.js.json",
+      "outputPath": "translator/translated_app/Content_OrcVillage.4a475e7efa27ca02b007.js",
+      "applied": 1045,
       "skipped": 0,
       "rebase": {
         "total": 1877,
         "matched": 1877,
         "overlays": 0,
         "unmatched": 0,
-        "mode": "verified_new_offsets_no_relocation"
+        "mode": "verified_0.9.20_exact_offsets"
       }
     },
     {
       "jsonName": "Content_Other.e87444bde91ff19713d3.js.json",
-      "outputPath": "D:\\Codex\\COC2 0.914\\translator\\translated_app\\Content_Other.e87444bde91ff19713d3.js",
-      "applied": 339,
+      "outputPath": "translator/translated_app/Content_Other.e87444bde91ff19713d3.js",
+      "applied": 348,
       "skipped": 0,
       "rebase": {
         "total": 831,
         "matched": 831,
         "overlays": 0,
         "unmatched": 0,
-        "mode": "verified_new_offsets_no_relocation"
+        "mode": "verified_0.9.20_exact_offsets"
       }
     },
     {
       "jsonName": "Content_Starhome.f5487356c1f7239c519d.js.json",
-      "outputPath": "D:\\Codex\\COC2 0.914\\translator\\translated_app\\Content_Starhome.f5487356c1f7239c519d.js",
+      "outputPath": "translator/translated_app/Content_Starhome.f5487356c1f7239c519d.js",
       "applied": 219,
       "skipped": 0,
       "rebase": {
@@ -328,85 +329,85 @@
         "matched": 398,
         "overlays": 0,
         "unmatched": 0,
-        "mode": "verified_new_offsets_no_relocation"
+        "mode": "verified_0.9.20_exact_offsets"
       }
     },
     {
-      "jsonName": "Content_TychrisPalace.b9e39d72edfd9cef09b7.js.json",
-      "outputPath": "D:\\Codex\\COC2 0.914\\translator\\translated_app\\Content_TychrisPalace.b9e39d72edfd9cef09b7.js",
-      "applied": 1814,
+      "jsonName": "Content_TychrisPalace.d0a97e5f4f165c2877e4.js.json",
+      "outputPath": "translator/translated_app/Content_TychrisPalace.d0a97e5f4f165c2877e4.js",
+      "applied": 1839,
       "skipped": 0,
       "rebase": {
-        "total": 3104,
-        "matched": 3104,
+        "total": 3112,
+        "matched": 3112,
         "overlays": 0,
         "unmatched": 0,
-        "mode": "verified_new_offsets_no_relocation"
+        "mode": "verified_0.9.20_exact_offsets"
       }
     },
     {
-      "jsonName": "Content_Undermountain.d030bf98ce3c5401b17c.js.json",
-      "outputPath": "D:\\Codex\\COC2 0.914\\translator\\translated_app\\Content_Undermountain.d030bf98ce3c5401b17c.js",
-      "applied": 1138,
+      "jsonName": "Content_Undermountain.00e192f94e9c2ae5cb98.js.json",
+      "outputPath": "translator/translated_app/Content_Undermountain.00e192f94e9c2ae5cb98.js",
+      "applied": 1140,
       "skipped": 0,
       "rebase": {
         "total": 2154,
         "matched": 2154,
         "overlays": 0,
         "unmatched": 0,
-        "mode": "verified_new_offsets_no_relocation"
+        "mode": "verified_0.9.20_exact_offsets"
       }
     },
     {
-      "jsonName": "Content_Valley.f686fcab92c6a1fc35e3.js.json",
-      "outputPath": "D:\\Codex\\COC2 0.914\\translator\\translated_app\\Content_Valley.f686fcab92c6a1fc35e3.js",
-      "applied": 2551,
+      "jsonName": "Content_Valley.7fb3eca3dd6e12bf6026.js.json",
+      "outputPath": "translator/translated_app/Content_Valley.7fb3eca3dd6e12bf6026.js",
+      "applied": 2746,
       "skipped": 0,
       "rebase": {
-        "total": 4626,
-        "matched": 4626,
+        "total": 4970,
+        "matched": 4970,
         "overlays": 0,
         "unmatched": 0,
-        "mode": "verified_new_offsets_no_relocation"
+        "mode": "verified_0.9.20_exact_offsets"
       }
     },
     {
-      "jsonName": "Content_Wayfort.c74c265989837448bd00.js.json",
-      "outputPath": "D:\\Codex\\COC2 0.914\\translator\\translated_app\\Content_Wayfort.c74c265989837448bd00.js",
-      "applied": 7022,
+      "jsonName": "Content_Wayfort.f2f0db94f72535e1041a.js.json",
+      "outputPath": "translator/translated_app/Content_Wayfort.f2f0db94f72535e1041a.js",
+      "applied": 7213,
       "skipped": 0,
       "rebase": {
-        "total": 12500,
-        "matched": 12500,
+        "total": 12800,
+        "matched": 12800,
         "overlays": 0,
         "unmatched": 0,
-        "mode": "verified_new_offsets_no_relocation"
+        "mode": "verified_0.9.20_exact_offsets"
       }
     },
     {
-      "jsonName": "Content_WindyPeaks.2e719cb9dd55ee628d42.js.json",
-      "outputPath": "D:\\Codex\\COC2 0.914\\translator\\translated_app\\Content_WindyPeaks.2e719cb9dd55ee628d42.js",
-      "applied": 1014,
+      "jsonName": "Content_WindyPeaks.3f63274fab112aa6f968.js.json",
+      "outputPath": "translator/translated_app/Content_WindyPeaks.3f63274fab112aa6f968.js",
+      "applied": 1012,
       "skipped": 0,
       "rebase": {
         "total": 1902,
         "matched": 1902,
         "overlays": 0,
         "unmatched": 0,
-        "mode": "verified_new_offsets_no_relocation"
+        "mode": "verified_0.9.20_exact_offsets"
       }
     },
     {
-      "jsonName": "Content_WinterCity.778f37250cf4cc4b7f5a.js.json",
-      "outputPath": "D:\\Codex\\COC2 0.914\\translator\\translated_app\\Content_WinterCity.778f37250cf4cc4b7f5a.js",
-      "applied": 1059,
+      "jsonName": "Content_WinterCity.ea3f9cecda004f62da8d.js.json",
+      "outputPath": "translator/translated_app/Content_WinterCity.ea3f9cecda004f62da8d.js",
+      "applied": 1060,
       "skipped": 0,
       "rebase": {
         "total": 1975,
         "matched": 1975,
         "overlays": 0,
         "unmatched": 0,
-        "mode": "verified_new_offsets_no_relocation"
+        "mode": "verified_0.9.20_exact_offsets"
       }
     }
   ]
